@@ -88,7 +88,7 @@
   }
  },
  "fundamentals:AAOI": {
-  "fetched_at": "2026-11-27T12:35:18.806599+00:00",
+  "fetched_at": "2026-11-30T12:36:09.621982+00:00",
   "value": {
    "description": "Applied Optoelectronics, Inc. engages in the design, manufacture, and sale of fiber-optic networking products in the United States, Taiwan, and China.",
    "gross_margin": 0.2821861973135711,
@@ -264,7 +264,7 @@
   }
  },
  "fundamentals:ABNB": {
-  "fetched_at": "2026-11-17T12:34:54.041539+00:00",
+  "fetched_at": "2026-11-30T12:36:09.016743+00:00",
   "value": {
    "description": "Airbnb, Inc., together with its subsidiaries, operates a platform for stays, experiences, and services worldwide.",
    "gross_margin": 0.8662969808995687,
@@ -276,7 +276,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-11",
    "operating_margin": 0.4150749640583282,
    "operating_margin_change": 0.20498627226231936,
    "profitable": true,
@@ -352,7 +352,7 @@
   }
  },
  "fundamentals:ABVX": {
-  "fetched_at": "2026-11-27T12:35:18.576856+00:00",
+  "fetched_at": "2026-11-30T12:36:09.441276+00:00",
   "value": {
    "description": "ABIVAX Soci\u00e9t\u00e9 Anonyme, a clinical-stage biotechnology company, develops therapeutics that harness the body's natural regulatory mechanisms to stabilize the immune response in patients with chronic inflammatory diseases.",
    "gross_margin": null,
@@ -2140,7 +2140,7 @@
   }
  },
  "fundamentals:ASTS": {
-  "fetched_at": "2026-11-27T12:35:18.936137+00:00",
+  "fetched_at": "2026-11-30T12:36:09.472012+00:00",
   "value": {
    "description": "AST SpaceMobile, Inc., together with its subsidiaries, designs and develops the constellation of BlueBird satellites in the United States.",
    "gross_margin": 0.40185723399730633,
@@ -2272,7 +2272,7 @@
   }
  },
  "fundamentals:AXON": {
-  "fetched_at": "2026-11-27T12:35:18.461160+00:00",
+  "fetched_at": "2026-11-30T12:36:08.590829+00:00",
   "value": {
    "description": "Axon Enterprise, Inc. provides public safety technology solutions in the United States and internationally.",
    "gross_margin": 0.5668105583157412,
@@ -2624,7 +2624,7 @@
   }
  },
  "fundamentals:BBWI": {
-  "fetched_at": "2026-11-27T12:35:18.953896+00:00",
+  "fetched_at": "2026-11-30T12:36:09.182811+00:00",
   "value": {
    "description": "Bath & Body Works, Inc. operates as a specialty retailer of personal care and home fragrance products.",
    "gross_margin": 0.40456563094483194,
@@ -3496,19 +3496,19 @@
   }
  },
  "fundamentals:BURL": {
-  "fetched_at": "2026-09-22T12:42:59.828052+00:00",
+  "fetched_at": "2026-11-30T12:36:08.704544+00:00",
   "value": {
    "description": "Burlington Stores, Inc. operates as a retailer of branded merchandise in the United States and Puerto Rico.",
    "gross_margin": 0.4624018615291199,
    "gross_margin_change": 0.020716503318382873,
    "industry": "Apparel Retail",
    "last_earnings": {
-    "eps_actual": 2.96,
-    "eps_estimate": 2.18681,
-    "quarter": "2026-07-31"
+    "eps_actual": 1.7,
+    "eps_estimate": 1.71925,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-11-27",
+   "next_earnings": "2027-03-04",
    "operating_margin": 0.08495491567527562,
    "operating_margin_change": 0.02625430677496156,
    "profitable": true,
@@ -4244,27 +4244,23 @@
   }
  },
  "fundamentals:CELH": {
-  "fetched_at": "2026-09-15T12:42:53.375629+00:00",
+  "fetched_at": "2026-11-30T12:36:09.416371+00:00",
   "value": {
    "description": "Celsius Holdings, Inc. develops, processes, manufactures, markets, sells, and distributes functional energy drinks in the United States, North America, Europe, the Asia Pacific, and internationally.",
-   "gross_margin": 0.4813253048873674,
-   "gross_margin_change": -0.0017564147321134094,
+   "gross_margin": 0.467705269419802,
+   "gross_margin_change": -0.013620035467565406,
    "industry": "Beverages - Non-Alcoholic",
    "last_earnings": {
-    "eps_actual": 0.36,
-    "eps_estimate": 0.41804,
-    "quarter": "2026-06-30"
+    "eps_actual": 0.41,
+    "eps_estimate": 0.33726,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-11-09",
-   "operating_margin": 0.19086713329461746,
-   "operating_margin_change": 0.007609720645997131,
+   "latest_quarter": "2026-09-30",
+   "next_earnings": "2026-11-05",
+   "operating_margin": 0.20719806238698438,
+   "operating_margin_change": 0.016330929092366914,
    "profitable": true,
    "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 739259000.0
-    },
     {
      "quarter": "2025-09-30",
      "revenue": 725106000.0
@@ -4280,15 +4276,19 @@
     {
      "quarter": "2026-06-30",
      "revenue": 817925000.0
+    },
+    {
+     "quarter": "2026-09-30",
+     "revenue": 847228000.0
     }
    ],
-   "revenue_qoq": 0.045117969883020415,
-   "revenue_yoy": 0.10641196116651952,
+   "revenue_qoq": 0.03582602316838335,
+   "revenue_yoy": 0.1684195138365976,
    "sector": "Consumer Defensive"
   }
  },
  "fundamentals:CF": {
-  "fetched_at": "2026-11-20T12:34:38.365732+00:00",
+  "fetched_at": "2026-11-30T12:36:09.472028+00:00",
   "value": {
    "description": "CF Industries Holdings, Inc., together with its subsidiaries, engages in the production of ammonia in North America, Europe, and internationally.",
    "gross_margin": 0.3870967741935484,
@@ -4300,7 +4300,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-17",
    "operating_margin": 0.34139784946236557,
    "operating_margin_change": -0.15500179050163082,
    "profitable": true,
@@ -4904,7 +4904,7 @@
   }
  },
  "fundamentals:CNQ": {
-  "fetched_at": "2026-11-23T12:35:47.196868+00:00",
+  "fetched_at": "2026-11-30T12:36:09.712064+00:00",
   "value": {
    "description": "Canadian Natural Resources Limited engages in the acquisition, exploration, development, production, marketing, and sale of crude oil, natural gas, and natural gas liquids (NGLs) in Western Canada, the United Kingdom\u2026",
    "gross_margin": 0.3125998849325577,
@@ -5256,7 +5256,7 @@
   }
  },
  "fundamentals:CPNG": {
-  "fetched_at": "2026-11-27T12:35:18.533428+00:00",
+  "fetched_at": "2026-11-30T12:36:08.849093+00:00",
   "value": {
    "description": "Coupang, Inc., together with its subsidiaries, owns and operates retail business through its mobile applications and internet websites in South Korea and internationally.",
    "gross_margin": 0.2570768921903232,
@@ -5776,7 +5776,7 @@
   }
  },
  "fundamentals:CVNA": {
-  "fetched_at": "2026-11-11T12:33:43.453739+00:00",
+  "fetched_at": "2026-11-30T12:36:09.325692+00:00",
   "value": {
    "description": "Carvana Co., together with its subsidiaries, operates an e-commerce platform for buying and selling used cars.",
    "gross_margin": 0.18917910447761194,
@@ -5788,7 +5788,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-28",
+   "next_earnings": "2027-02-17",
    "operating_margin": 0.08880597014925373,
    "operating_margin_change": -0.0033849192216790225,
    "profitable": true,
@@ -6260,19 +6260,19 @@
   }
  },
  "fundamentals:DELL": {
-  "fetched_at": "2026-09-15T12:42:53.634092+00:00",
+  "fetched_at": "2026-11-30T12:36:08.805871+00:00",
   "value": {
    "description": "Dell Technologies Inc. designs, develops, manufactures, markets, sells, and supports various comprehensive and integrated solutions, products, and services in the Americas, Europe, the Middle East, Asia, and\u2026",
    "gross_margin": 0.20927806518915926,
    "gross_margin_change": 0.03177703877613067,
    "industry": "Computer Hardware",
    "last_earnings": {
-    "eps_actual": 7.04,
-    "eps_estimate": 4.91833,
-    "quarter": "2026-07-31"
+    "eps_actual": 9.45,
+    "eps_estimate": 6.58732,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-11-27",
+   "next_earnings": "2027-02-25",
    "operating_margin": 0.11649741329756659,
    "operating_margin_change": 0.030689284106380055,
    "profitable": true,
@@ -7052,27 +7052,23 @@
   }
  },
  "fundamentals:ELF": {
-  "fetched_at": "2026-09-22T12:43:00.043618+00:00",
+  "fetched_at": "2026-11-30T12:36:09.128162+00:00",
   "value": {
    "description": "e.l.f. Beauty, Inc., a beauty company, provides cosmetics and skin care products worldwide.",
-   "gross_margin": 0.8320034712009229,
-   "gross_margin_change": 0.10540918507964758,
+   "gross_margin": 0.7108537372123744,
+   "gross_margin_change": -0.12114973398854845,
    "industry": "Household & Personal Products",
    "last_earnings": {
-    "eps_actual": 1.75,
-    "eps_estimate": 0.71748,
-    "quarter": "2026-06-30"
+    "eps_actual": 1.21,
+    "eps_estimate": 0.59875,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-11-04",
-   "operating_margin": 0.2472417094830122,
-   "operating_margin_change": 0.23095831249397164,
+   "latest_quarter": "2026-09-30",
+   "next_earnings": "2027-02-03",
+   "operating_margin": 0.13460415962643238,
+   "operating_margin_change": -0.11263754985657981,
    "profitable": true,
    "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 353739000.0
-    },
     {
      "quarter": "2025-09-30",
      "revenue": 343936000.0
@@ -7088,10 +7084,14 @@
     {
      "quarter": "2026-06-30",
      "revenue": 479373000.0
+    },
+    {
+     "quarter": "2026-09-30",
+     "revenue": 520816000.0
     }
    ],
-   "revenue_qoq": 0.06695200448705974,
-   "revenue_yoy": 0.35516016045728627,
+   "revenue_qoq": 0.08645251192703807,
+   "revenue_yoy": 0.5142817268328992,
    "sector": "Consumer Defensive"
   }
  },
@@ -7492,7 +7492,7 @@
   }
  },
  "fundamentals:EXPE": {
-  "fetched_at": "2026-11-23T12:35:47.449916+00:00",
+  "fetched_at": "2026-11-30T12:36:09.610337+00:00",
   "value": {
    "description": "Expedia Group, Inc. operates as an online travel company in the United States and internationally.",
    "gross_margin": 0.9151478331308222,
@@ -7504,7 +7504,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-04",
+   "next_earnings": "2027-02-11",
    "operating_margin": 0.2782503037667072,
    "operating_margin_change": 0.0884472910204731,
    "profitable": true,
@@ -8020,7 +8020,7 @@
   }
  },
  "fundamentals:FOXA": {
-  "fetched_at": "2026-11-16T12:42:18.820184+00:00",
+  "fetched_at": "2026-11-30T12:36:09.295542+00:00",
   "value": {
    "description": "Fox Corporation operates as a news, sports, and entertainment company in the United States.",
    "gross_margin": null,
@@ -8032,7 +8032,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-02",
+   "next_earnings": "2027-02-04",
    "operating_margin": 0.33318748632684314,
    "operating_margin_change": 0.07582756230025245,
    "profitable": true,
@@ -8284,7 +8284,7 @@
   }
  },
  "fundamentals:FUTU": {
-  "fetched_at": "2026-11-24T12:35:33.906740+00:00",
+  "fetched_at": "2026-11-30T12:36:08.590795+00:00",
   "value": {
    "description": "Futu Holdings Limited engages in the provision of digitalized securities brokerage and wealth management product distribution service in Hong Kong and internationally.",
    "gross_margin": 0.8415629996303754,
@@ -8328,7 +8328,7 @@
   }
  },
  "fundamentals:GAP": {
-  "fetched_at": "2026-11-27T12:35:18.567204+00:00",
+  "fetched_at": "2026-11-30T12:36:08.649059+00:00",
   "value": {
    "description": "The Gap, Inc. operates as an apparel retail company in the United States, Canada, Japan, Taiwan, and internationally.",
    "gross_margin": 0.5283483976992605,
@@ -10044,7 +10044,7 @@
   }
  },
  "fundamentals:INOD": {
-  "fetched_at": "2026-11-27T12:35:18.877826+00:00",
+  "fetched_at": "2026-11-30T12:36:08.837394+00:00",
   "value": {
    "description": "Innodata Inc. operates as a data engineering company in the United States, the United Kingdom, the Netherlands, Canada, Germany, Belgium, and internationally.",
    "gross_margin": 0.3716559643581752,
@@ -10528,7 +10528,7 @@
   }
  },
  "fundamentals:JD": {
-  "fetched_at": "2026-11-27T12:35:18.731084+00:00",
+  "fetched_at": "2026-11-30T12:36:09.162545+00:00",
   "value": {
    "description": "JD.com, Inc. operates as a supply chain-based technology and service provider in the People's Republic of China and Europe.",
    "gross_margin": 0.1807566708549612,
@@ -12368,7 +12368,7 @@
   }
  },
  "fundamentals:MELI": {
-  "fetched_at": "2026-11-27T12:35:18.495600+00:00",
+  "fetched_at": "2026-11-30T12:36:08.590840+00:00",
   "value": {
    "description": "MercadoLibre, Inc. operates online commerce platforms in Brazil, Mexico, Argentina, and internationally.",
    "gross_margin": 0.40781395348837207,
@@ -12580,7 +12580,7 @@
   }
  },
  "fundamentals:MOS": {
-  "fetched_at": "2026-11-17T12:34:54.815700+00:00",
+  "fetched_at": "2026-11-30T12:36:09.037693+00:00",
   "value": {
    "description": "The Mosaic Company, through its subsidiaries, produces and markets concentrated phosphate and potash crop nutrients.",
    "gross_margin": 0.027123782493710894,
@@ -12592,7 +12592,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-03",
+   "next_earnings": "2027-02-23",
    "operating_margin": -0.03115526027220538,
    "operating_margin_change": -0.020780273550772003,
    "profitable": false,
@@ -13196,7 +13196,7 @@
   }
  },
  "fundamentals:NEM": {
-  "fetched_at": "2026-11-18T12:34:27.666259+00:00",
+  "fetched_at": "2026-11-30T12:36:09.761744+00:00",
   "value": {
    "description": "Newmont Corporation operates as a gold producer.",
    "gross_margin": 0.5638849599245639,
@@ -13208,7 +13208,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-22",
+   "next_earnings": "2027-02-18",
    "operating_margin": 0.49992142071349993,
    "operating_margin_change": -0.01576998170559124,
    "profitable": true,
@@ -13716,7 +13716,7 @@
   }
  },
  "fundamentals:NU": {
-  "fetched_at": "2026-11-27T12:35:18.784558+00:00",
+  "fetched_at": "2026-11-30T12:36:09.145246+00:00",
   "value": {
    "description": "Nu Holdings Ltd. provides digital banking platform in Brazil, Mexico, Colombia, the Cayman Islands, and the United States.",
    "gross_margin": null,
@@ -14420,7 +14420,7 @@
   }
  },
  "fundamentals:PAAS": {
-  "fetched_at": "2026-11-23T12:35:47.770802+00:00",
+  "fetched_at": "2026-11-30T12:36:09.748122+00:00",
   "value": {
    "description": "Pan American Silver Corp. engages in the exploration, mine development, extraction, processing, refining, and reclamation of mines in Chile, Peru, Brazil, Mexico, Canada, Argentina, Bolivia, and Guatemala.",
    "gross_margin": 0.37077534791252487,
@@ -14432,7 +14432,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-04",
+   "next_earnings": "2027-02-17",
    "operating_margin": 0.34493041749502984,
    "operating_margin_change": -0.03496282093913389,
    "profitable": true,
@@ -14552,7 +14552,7 @@
   }
  },
  "fundamentals:PBR": {
-  "fetched_at": "2026-11-18T12:34:28.691510+00:00",
+  "fetched_at": "2026-11-30T12:36:09.016715+00:00",
   "value": {
    "description": "Petr\u00f3leo Brasileiro S.A. - Petrobras explores, produces, and sells oil and gas in Brazil, China, the United States, the Americas, Asia, Europe, Singapore, and internationally.",
    "gross_margin": 0.5367089375644681,
@@ -15428,7 +15428,7 @@
   }
  },
  "fundamentals:QXO": {
-  "fetched_at": "2026-11-27T12:35:18.640185+00:00",
+  "fetched_at": "2026-11-30T12:36:09.270418+00:00",
   "value": {
    "description": "QXO, Inc. distributes roofing, waterproofing and complementary building products in the United States and Canada.",
    "gross_margin": 0.2819203268641471,
@@ -16484,27 +16484,23 @@
   }
  },
  "fundamentals:SE": {
-  "fetched_at": "2026-11-11T12:33:43.488173+00:00",
+  "fetched_at": "2026-11-30T12:36:08.891354+00:00",
   "value": {
    "description": "Sea Limited, through its subsidiaries, operates as a technology company in Southeast Asia, Latin America, the rest of Asia, and internationally.",
-   "gross_margin": 0.4558277783691602,
-   "gross_margin_change": 0.01263131832533343,
+   "gross_margin": 0.4585540399269006,
+   "gross_margin_change": 0.0027262615577403615,
    "industry": "Internet Retail",
    "last_earnings": {
     "eps_actual": 0.9152,
     "eps_estimate": 0.97312,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
+   "latest_quarter": "2026-09-30",
    "next_earnings": "2026-11-10",
-   "operating_margin": 0.08350635014167711,
-   "operating_margin_change": -4.2493681821603735e-05,
+   "operating_margin": 0.07738860657605831,
+   "operating_margin_change": -0.006117743565618797,
    "profitable": true,
    "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 5259477000.0
-    },
     {
      "quarter": "2025-09-30",
      "revenue": 5986024000.0
@@ -16520,10 +16516,14 @@
     {
      "quarter": "2026-06-30",
      "revenue": 7787779000.0
+    },
+    {
+     "quarter": "2026-09-30",
+     "revenue": 8582284000.0
     }
    ],
-   "revenue_qoq": 0.09725834023835755,
-   "revenue_yoy": 0.48071357665410464,
+   "revenue_qoq": 0.1020194589497212,
+   "revenue_yoy": 0.43372027910345823,
    "sector": "Consumer Cyclical"
   }
  },
@@ -16616,7 +16616,7 @@
   }
  },
  "fundamentals:SHEL": {
-  "fetched_at": "2026-11-23T12:35:46.974394+00:00",
+  "fetched_at": "2026-11-30T12:36:09.604260+00:00",
   "value": {
    "description": "Shell plc operates as an energy and petrochemical company in Europe, Asia, Oceania, Africa, the United States, and other parts of the Americas.",
    "gross_margin": 0.22457134240909873,
@@ -16628,7 +16628,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
+   "next_earnings": "2027-02-04",
    "operating_margin": 0.1876292434947441,
    "operating_margin_change": 0.027304304764075638,
    "profitable": true,
@@ -16880,7 +16880,7 @@
   }
  },
  "fundamentals:SLS": {
-  "fetched_at": "2026-11-25T12:35:56.027736+00:00",
+  "fetched_at": "2026-11-30T12:36:09.016734+00:00",
   "value": {
    "description": "SELLAS Life Sciences Group, Inc., a late-stage clinical biopharmaceutical company, focuses on the development of novel therapeutics for various cancer indications in the United States.",
    "gross_margin": null,
@@ -17840,7 +17840,7 @@
   }
  },
  "fundamentals:TECK": {
-  "fetched_at": "2026-11-27T12:35:18.953910+00:00",
+  "fetched_at": "2026-11-30T12:36:09.561028+00:00",
   "value": {
    "description": "Teck Resources Limited engages in research, exploration, development, processing, smelting, refining, and reclamation of mineral properties in Asia, the Americas, and Europe.",
    "gross_margin": 0.3736993579809608,
@@ -18060,7 +18060,7 @@
   }
  },
  "fundamentals:TJX": {
-  "fetched_at": "2026-11-27T12:35:18.495140+00:00",
+  "fetched_at": "2026-11-30T12:36:08.740619+00:00",
   "value": {
    "description": "The TJX Companies, Inc., together with its subsidiaries, operates as an off-price apparel and home fashions retailer worldwide.",
    "gross_margin": 0.3341238471673254,
@@ -20254,7 +20254,7 @@
   }
  },
  "fundamentals:WPM": {
-  "fetched_at": "2026-11-27T12:35:18.721236+00:00",
+  "fetched_at": "2026-11-30T12:36:08.590818+00:00",
   "value": {
    "description": "Wheaton Precious Metals Corp. operates as a precious metal streaming company.",
    "gross_margin": 0.697784469778447,
@@ -20682,7 +20682,7 @@
   }
  },
  "fundamentals:ZETA": {
-  "fetched_at": "2026-11-19T12:34:43.913981+00:00",
+  "fetched_at": "2026-11-30T12:36:09.326506+00:00",
   "value": {
    "description": "Zeta Global Holdings Corp. operates an omnichannel data-driven cloud platform that provides enterprises with consumer intelligence and marketing automation software in the United States and internationally.",
    "gross_margin": 0.6029030280640931,
@@ -20694,7 +20694,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-09",
+   "next_earnings": "2027-02-23",
    "operating_margin": 0.10134210750662731,
    "operating_margin_change": 0.06311875702352789,
    "profitable": true,
@@ -20814,7 +20814,7 @@
   }
  },
  "fundamentals:ZS": {
-  "fetched_at": "2026-11-27T12:35:18.603789+00:00",
+  "fetched_at": "2026-11-30T12:36:08.693433+00:00",
   "value": {
    "description": "Zscaler, Inc. operates as a cloud security company worldwide.",
    "gross_margin": 0.7673485974493005,
