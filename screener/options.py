@@ -132,7 +132,10 @@ def fetch_chain(symbol: str, timeout: int = 30, max_retries: int = 4) -> Chain |
                 log.debug("%s: chain http %d, retrying", symbol, response.status_code)
                 _back_off(THROTTLE_BACKOFF * 2**attempt)
                 continue
-            log.debug("%s: chain http %d", symbol, response.status_code)
+            if response.status_code == 404:
+                log.debug("%s: chain http %d", symbol, response.status_code)
+            else:
+                log.warning("%s: chain http %d", symbol, response.status_code)
             return None
         except (requests.RequestException, ValueError, KeyError) as exc:
             log.debug("%s: chain fetch failed (%s)", symbol, exc)
@@ -144,6 +147,7 @@ def fetch_chain(symbol: str, timeout: int = 30, max_retries: int = 4) -> Chain |
 
     spot = float(data.get("current_price") or 0.0)
     if spot <= 0:
+        log.warning("%s: chain has no usable current price", symbol)
         return None
 
     sides: dict[str, list[Contract]] = {"P": [], "C": []}
@@ -176,6 +180,7 @@ def fetch_chain(symbol: str, timeout: int = 30, max_retries: int = 4) -> Chain |
     # rankings want it, and so does the call ranking. Dropping the whole chain
     # here because one side came back empty would take all three with it.
     if not puts and not calls:
+        log.warning("%s: chain has no contracts with usable IV and delta", symbol)
         return None
     return Chain(symbol=symbol, spot=spot, puts=puts, calls=calls)
 

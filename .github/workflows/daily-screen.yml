@@ -96,7 +96,10 @@ jobs:
       - name: Make sure there is a list to publish
         id: publish
         run: |
-          if [ -s site/data/latest.json ] && python -c "import json,sys; sys.exit(0 if json.load(open('site/data/latest.json'))['picks'] else 1)"; then
+          has_picks() {
+            [ -s "$1" ] && python -c "import json,sys; sys.exit(0 if json.load(open(sys.argv[1]))['picks'] else 1)" "$1" 2>/dev/null
+          }
+          if has_picks site/data/latest.json; then
             echo "Publishing today's run."
             echo "fell_back=no" >> "$GITHUB_OUTPUT"
             exit 0
@@ -106,15 +109,17 @@ jobs:
           # back to the last list that actually ran. That file carries its own
           # date, and the page raises a stale banner once the date is old enough
           # to matter. A blank page would be the worse answer.
-          last=$(ls history/*.json 2>/dev/null | sort | tail -1)
-          if [ -z "$last" ]; then
-            echo "::error::No list today and nothing in history/ to fall back on."
-            exit 1
-          fi
-          mkdir -p site/data
-          cp "$last" site/data/latest.json
-          echo "Falling back to $last."
-          echo "fell_back=yes" >> "$GITHUB_OUTPUT"
+          while IFS= read -r last; do
+            if has_picks "$last"; then
+              mkdir -p site/data
+              cp "$last" site/data/latest.json
+              echo "Falling back to $last."
+              echo "fell_back=yes" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done < <(printf '%s\n' history/*.json | sort -r)
+          echo "::error::No list today and nothing in history/ to fall back on."
+          exit 1
 
       - name: Commit the caches
         if: steps.screen.outcome == 'success'

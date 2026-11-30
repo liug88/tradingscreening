@@ -117,6 +117,23 @@ class TestFetchChain:
         assert options.fetch_chain("TEST") is None
         assert len(calls) == 1
 
+    def test_unexpected_status_is_visible(self, monkeypatch, caplog):
+        self._responses(monkeypatch, [403])
+        assert options.fetch_chain("TEST") is None
+        assert "TEST: chain http 403" in caplog.text
+
+    def test_unusable_chain_is_visible(self, monkeypatch, caplog):
+        self._responses(monkeypatch, [200])
+        monkeypatch.setattr(TestFetchChain, "CHAIN", {"data": {"current_price": 0}})
+        assert options.fetch_chain("TEST") is None
+        assert "TEST: chain has no usable current price" in caplog.text
+
+    def test_empty_contracts_are_visible(self, monkeypatch, caplog):
+        self._responses(monkeypatch, [200])
+        monkeypatch.setattr(TestFetchChain, "CHAIN", {"data": {"current_price": 100, "options": []}})
+        assert options.fetch_chain("TEST") is None
+        assert "TEST: chain has no contracts with usable IV and delta" in caplog.text
+
 
 class TestBothSides:
     """One download, two rights. The parser used to drop the calls at the door,
