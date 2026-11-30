@@ -397,11 +397,13 @@ between throwaway runners and how the IV history accumulates.
 
 `site/data/latest.json` is gitignored, so a fresh checkout never has one. On a
 market holiday, on a design push, or after a failed run, the workflow copies the
-newest file in `history/` into place and publishes that instead. The file
+newest readable file in `history/` with picks into place and publishes that instead. The file
 carries its own date, and the page raises a stale banner once that date is more
 than four days old. A stale list she can see the date of beats a blank page.
 
 A failed screen still turns the run red, so it does not pass unnoticed.
+Unexpected CBOE HTTP statuses and unusable chain data are logged so a missing
+list can be distinguished from an ordinary missing symbol.
 
 A failed catalyst does not. The screen publishes without the notes, as it
 should at 6:45 in the morning, and for a fortnight in September 2026 nobody
