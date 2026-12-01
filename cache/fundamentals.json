@@ -88,7 +88,7 @@
   }
  },
  "fundamentals:AAOI": {
-  "fetched_at": "2026-11-30T12:36:09.621982+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744116+00:00",
   "value": {
    "description": "Applied Optoelectronics, Inc. engages in the design, manufacture, and sale of fiber-optic networking products in the United States, Taiwan, and China.",
    "gross_margin": 0.2821861973135711,
@@ -100,7 +100,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-25",
    "operating_margin": 0.02489300602130616,
    "operating_margin_change": 0.14914660904753557,
    "profitable": true,
@@ -352,7 +352,7 @@
   }
  },
  "fundamentals:ABVX": {
-  "fetched_at": "2026-11-30T12:36:09.441276+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744043+00:00",
   "value": {
    "description": "ABIVAX Soci\u00e9t\u00e9 Anonyme, a clinical-stage biotechnology company, develops therapeutics that harness the body's natural regulatory mechanisms to stabilize the immune response in patients with chronic inflammatory diseases.",
    "gross_margin": null,
@@ -364,7 +364,7 @@
     "quarter": "2026-06-30"
    },
    "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-09-21",
+   "next_earnings": "2027-03-22",
    "operating_margin": null,
    "operating_margin_change": null,
    "profitable": null,
@@ -2140,7 +2140,7 @@
   }
  },
  "fundamentals:ASTS": {
-  "fetched_at": "2026-11-30T12:36:09.472012+00:00",
+  "fetched_at": "2026-12-01T12:44:19.177690+00:00",
   "value": {
    "description": "AST SpaceMobile, Inc., together with its subsidiaries, designs and develops the constellation of BlueBird satellites in the United States.",
    "gross_margin": 0.40185723399730633,
@@ -2152,7 +2152,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-09",
+   "next_earnings": "2027-03-01",
    "operating_margin": -3.9852082890290874,
    "operating_margin_change": 1.4610480561485777,
    "profitable": false,
@@ -2272,7 +2272,7 @@
   }
  },
  "fundamentals:AXON": {
-  "fetched_at": "2026-11-30T12:36:08.590829+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744052+00:00",
   "value": {
    "description": "Axon Enterprise, Inc. provides public safety technology solutions in the United States and internationally.",
    "gross_margin": 0.5668105583157412,
@@ -2284,7 +2284,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-24",
    "operating_margin": 0.04631535384798262,
    "operating_margin_change": -0.005407964325944752,
    "profitable": true,
@@ -4112,7 +4112,7 @@
   }
  },
  "fundamentals:CDE": {
-  "fetched_at": "2026-11-12T12:34:36.359371+00:00",
+  "fetched_at": "2026-12-01T12:44:19.743989+00:00",
   "value": {
    "description": "Coeur Mining, Inc. operates as a gold and silver producer in the United States, Canada, and Mexico.",
    "gross_margin": 0.25821153783590345,
@@ -4124,7 +4124,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-04",
+   "next_earnings": "2027-02-17",
    "operating_margin": 0.18622714555273603,
    "operating_margin_change": -0.013648129873022441,
    "profitable": true,
@@ -4244,7 +4244,7 @@
   }
  },
  "fundamentals:CELH": {
-  "fetched_at": "2026-11-30T12:36:09.416371+00:00",
+  "fetched_at": "2026-12-01T12:44:20.132361+00:00",
   "value": {
    "description": "Celsius Holdings, Inc. develops, processes, manufactures, markets, sells, and distributes functional energy drinks in the United States, North America, Europe, the Asia Pacific, and internationally.",
    "gross_margin": 0.467705269419802,
@@ -4256,7 +4256,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-25",
    "operating_margin": 0.20719806238698438,
    "operating_margin_change": 0.016330929092366914,
    "profitable": true,
@@ -5124,7 +5124,7 @@
   }
  },
  "fundamentals:CORZ": {
-  "fetched_at": "2026-11-19T12:34:43.300870+00:00",
+  "fetched_at": "2026-12-01T12:44:20.390769+00:00",
   "value": {
    "description": "Core Scientific, Inc. provides infrastructure for high-density colocation services and digital asset mining in the United States.",
    "gross_margin": 0.5293688215540268,
@@ -5136,7 +5136,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-03-01",
    "operating_margin": 0.3401527058479984,
    "operating_margin_change": 0.43608391211349007,
    "profitable": true,
@@ -5256,7 +5256,7 @@
   }
  },
  "fundamentals:CPNG": {
-  "fetched_at": "2026-11-30T12:36:08.849093+00:00",
+  "fetched_at": "2026-12-01T12:44:20.364422+00:00",
   "value": {
    "description": "Coupang, Inc., together with its subsidiaries, owns and operates retail business through its mobile applications and internet websites in South Korea and internationally.",
    "gross_margin": 0.2570768921903232,
@@ -5268,7 +5268,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-03",
+   "next_earnings": "2027-02-25",
    "operating_margin": -0.0451716522786589,
    "operating_margin_change": 0.01761064221095266,
    "profitable": false,
@@ -5344,7 +5344,7 @@
   }
  },
  "fundamentals:CRDO": {
-  "fetched_at": "2026-09-17T12:43:41.905508+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744026+00:00",
   "value": {
    "description": "Credo Technology Group Holding Ltd provides various high-speed connectivity solutions for optical and electrical Ethernet and PCIe applications in the United States, Taiwan, Mainland China, Hong Kong, and other\u2026",
    "gross_margin": 0.6452569190589621,
@@ -5356,7 +5356,7 @@
     "quarter": "2026-07-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-11-30",
+   "next_earnings": "2026-12-01",
    "operating_margin": 0.25198172036500815,
    "operating_margin_change": -0.1046405453860279,
    "profitable": true,
@@ -6128,7 +6128,7 @@
   }
  },
  "fundamentals:DDOG": {
-  "fetched_at": "2026-11-23T12:35:46.996517+00:00",
+  "fetched_at": "2026-12-01T12:44:20.034066+00:00",
   "value": {
    "description": "Datadog, Inc. operates an observability and security platform for cloud applications in the United States and internationally.",
    "gross_margin": 0.8018803932870544,
@@ -6140,7 +6140,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-04",
+   "next_earnings": "2027-02-11",
    "operating_margin": 0.06334110217276896,
    "operating_margin_change": 0.05668456521271532,
    "profitable": true,
@@ -7316,7 +7316,7 @@
   }
  },
  "fundamentals:ET": {
-  "fetched_at": "2026-11-20T12:34:38.197485+00:00",
+  "fetched_at": "2026-12-01T12:44:19.833277+00:00",
   "value": {
    "description": "Energy Transfer LP, together with its subsidiaries, provides energy-related services in the United States.",
    "gross_margin": 0.13403228849419185,
@@ -7328,7 +7328,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-03",
+   "next_earnings": "2027-02-16",
    "operating_margin": 0.07500741179958494,
    "operating_margin_change": -0.029087654315636133,
    "profitable": true,
@@ -8196,7 +8196,7 @@
   }
  },
  "fundamentals:FTAI": {
-  "fetched_at": "2026-11-18T12:34:27.745341+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744084+00:00",
   "value": {
    "description": "FTAI Aviation Ltd. owns, acquires, and sells aviation equipment for the transportation of goods and people worldwide.",
    "gross_margin": 0.3176379855102556,
@@ -8208,7 +8208,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
+   "next_earnings": "2027-02-24",
    "operating_margin": 0.2290118108907316,
    "operating_margin_change": 0.018637080410239315,
    "profitable": true,
@@ -8284,7 +8284,7 @@
   }
  },
  "fundamentals:FUTU": {
-  "fetched_at": "2026-11-30T12:36:08.590795+00:00",
+  "fetched_at": "2026-12-01T12:44:19.963887+00:00",
   "value": {
    "description": "Futu Holdings Limited engages in the provision of digitalized securities brokerage and wealth management product distribution service in Hong Kong and internationally.",
    "gross_margin": 0.8415629996303754,
@@ -8296,7 +8296,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-19",
+   "next_earnings": "2027-03-11",
    "operating_margin": 0.6038529446888763,
    "operating_margin_change": -0.016064879975779545,
    "profitable": true,
@@ -8328,7 +8328,7 @@
   }
  },
  "fundamentals:GAP": {
-  "fetched_at": "2026-11-30T12:36:08.649059+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744100+00:00",
   "value": {
    "description": "The Gap, Inc. operates as an apparel retail company in the United States, Canada, Japan, Taiwan, and internationally.",
    "gross_margin": 0.5283483976992605,
@@ -8340,7 +8340,7 @@
     "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-11-19",
+   "next_earnings": "2027-03-04",
    "operating_margin": 0.1851547521227061,
    "operating_margin_change": 0.057902821896798184,
    "profitable": true,
@@ -9472,7 +9472,7 @@
   }
  },
  "fundamentals:HOOD": {
-  "fetched_at": "2026-11-06T12:33:11.667201+00:00",
+  "fetched_at": "2026-12-01T12:44:20.016679+00:00",
   "value": {
    "description": "Robinhood Markets, Inc. operates financial services platform in the United States.",
    "gross_margin": 0.860252808988764,
@@ -9484,7 +9484,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-27",
+   "next_earnings": "2027-02-10",
    "operating_margin": 0.48103932584269665,
    "operating_margin_change": 0.0422014053534,
    "profitable": true,
@@ -9516,7 +9516,7 @@
   }
  },
  "fundamentals:HPE": {
-  "fetched_at": "2026-11-24T12:35:32.306765+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744014+00:00",
   "value": {
    "description": "Hewlett Packard Enterprise Company, together with its subsidiaries, develops intelligent solutions in the United States, the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and internationally.",
    "gross_margin": 0.4011299435028249,
@@ -9528,7 +9528,7 @@
     "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-11-23",
+   "next_earnings": "2027-03-02",
    "operating_margin": 0.11987226725620241,
    "operating_margin_change": 0.04261060776940713,
    "profitable": true,
@@ -10176,7 +10176,7 @@
   }
  },
  "fundamentals:IONQ": {
-  "fetched_at": "2026-11-24T12:35:34.021178+00:00",
+  "fetched_at": "2026-12-01T12:44:19.946416+00:00",
   "value": {
    "description": "IonQ, Inc. develops quantum computing systems in the United States, Switzerland, and Internationally.",
    "gross_margin": 0.21875844929845656,
@@ -10188,7 +10188,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-24",
    "operating_margin": -2.49135654745126,
    "operating_margin_change": 1.7215478872770351,
    "profitable": false,
@@ -11100,7 +11100,7 @@
   }
  },
  "fundamentals:KTOS": {
-  "fetched_at": "2026-11-23T12:35:48.123036+00:00",
+  "fetched_at": "2026-12-01T12:44:20.196963+00:00",
   "value": {
    "description": "Kratos Defense & Security Solutions, Inc., a technology company, provides technology, hardware, products, system, and software for the defense, national security, and commercial markets in the United States, other North\u2026",
    "gross_margin": 0.22467147096227216,
@@ -11112,7 +11112,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-23",
    "operating_margin": -0.00847816871555744,
    "operating_margin_change": -0.006734489552523437,
    "profitable": false,
@@ -11760,7 +11760,7 @@
   }
  },
  "fundamentals:LUNR": {
-  "fetched_at": "2026-11-17T12:34:54.228150+00:00",
+  "fetched_at": "2026-12-01T12:44:19.177679+00:00",
   "value": {
    "description": "Intuitive Machines, Inc. operates as a space infrastructure and services company in the United States.",
    "gross_margin": 0.2570416258133523,
@@ -11772,7 +11772,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-12",
+   "next_earnings": "2027-03-25",
    "operating_margin": -0.12719865109783998,
    "operating_margin_change": 0.10452809068730542,
    "profitable": false,
@@ -12368,7 +12368,7 @@
   }
  },
  "fundamentals:MELI": {
-  "fetched_at": "2026-11-30T12:36:08.590840+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744060+00:00",
   "value": {
    "description": "MercadoLibre, Inc. operates online commerce platforms in Brazil, Mexico, Argentina, and internationally.",
    "gross_margin": 0.40781395348837207,
@@ -12380,7 +12380,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-04",
+   "next_earnings": "2027-02-25",
    "operating_margin": 0.06288372093023256,
    "operating_margin_change": -0.00428119204056103,
    "profitable": true,
@@ -13460,27 +13460,23 @@
   }
  },
  "fundamentals:NN": {
-  "fetched_at": "2026-09-15T12:42:53.607312+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744093+00:00",
   "value": {
    "description": "NextNav Inc. provides positioning, navigation, and timing (PNT) solutions in the United States.",
-   "gross_margin": -0.7869565217391304,
-   "gross_margin_change": 0.3457067948437841,
+   "gross_margin": -0.21238938053097345,
+   "gross_margin_change": 0.574567141208157,
    "industry": "Software - Infrastructure",
    "last_earnings": {
-    "eps_actual": -0.3896,
-    "eps_estimate": -0.155,
-    "quarter": "2026-06-30"
+    "eps_actual": -0.02,
+    "eps_estimate": -0.115,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-11-05",
-   "operating_margin": -17.60782608695652,
-   "operating_margin_change": 1.8323749180686058,
+   "latest_quarter": "2026-09-30",
+   "next_earnings": "2027-03-17",
+   "operating_margin": -12.393805309734514,
+   "operating_margin_change": 5.214020777222007,
    "profitable": false,
    "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 1202000.0
-    },
     {
      "quarter": "2025-09-30",
      "revenue": 887000.0
@@ -13496,10 +13492,14 @@
     {
      "quarter": "2026-06-30",
      "revenue": 1150000.0
+    },
+    {
+     "quarter": "2026-09-30",
+     "revenue": 1582000.0
     }
    ],
-   "revenue_qoq": 0.1557788944723617,
-   "revenue_yoy": -0.043261231281197965,
+   "revenue_qoq": 0.3756521739130434,
+   "revenue_yoy": 0.7835400225479143,
    "sector": "Technology"
   }
  },
@@ -13980,7 +13980,7 @@
   }
  },
  "fundamentals:OKLO": {
-  "fetched_at": "2026-11-20T12:34:39.249824+00:00",
+  "fetched_at": "2026-12-01T12:44:19.820645+00:00",
   "value": {
    "description": "Oklo Inc. develops fission power plants to provide energy at scale to customers in the United States.",
    "gross_margin": 0.41483073616335303,
@@ -13992,7 +13992,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-06",
+   "next_earnings": "2027-03-16",
    "operating_margin": -44.302525523911875,
    "operating_margin_change": 16.185077781873247,
    "profitable": false,
@@ -14068,7 +14068,7 @@
   }
  },
  "fundamentals:ON": {
-  "fetched_at": "2026-11-19T12:34:43.671039+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744069+00:00",
   "value": {
    "description": "ON Semiconductor Corporation provides intelligent sensing and power solutions in Hong Kong, Singapore, the United Kingdom, the United States, and internationally.",
    "gross_margin": 0.4139813040701388,
@@ -14080,7 +14080,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-02",
+   "next_earnings": "2027-02-08",
    "operating_margin": 0.22231899204552052,
    "operating_margin_change": 0.0353529801964404,
    "profitable": true,
@@ -14552,7 +14552,7 @@
   }
  },
  "fundamentals:PBR": {
-  "fetched_at": "2026-11-30T12:36:09.016715+00:00",
+  "fetched_at": "2026-12-01T12:44:20.074365+00:00",
   "value": {
    "description": "Petr\u00f3leo Brasileiro S.A. - Petrobras explores, produces, and sells oil and gas in Brazil, China, the United States, the Americas, Asia, Europe, Singapore, and internationally.",
    "gross_margin": 0.5367089375644681,
@@ -14564,7 +14564,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-10",
+   "next_earnings": "2027-03-04",
    "operating_margin": 0.3921181967113646,
    "operating_margin_change": -0.04091658770854789,
    "profitable": true,
@@ -15212,7 +15212,7 @@
   }
  },
  "fundamentals:PSX": {
-  "fetched_at": "2026-11-23T12:35:47.711073+00:00",
+  "fetched_at": "2026-12-01T12:44:20.196946+00:00",
   "value": {
    "description": "Phillips 66 operates as an integrated downstream energy provider in the United States, the United Kingdom, Germany, and internationally.",
    "gross_margin": 0.18074792243767313,
@@ -15224,7 +15224,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-28",
+   "next_earnings": "2027-02-03",
    "operating_margin": 0.12746339533043133,
    "operating_margin_change": 0.04354840827059288,
    "profitable": true,
@@ -15560,7 +15560,7 @@
   }
  },
  "fundamentals:RBRK": {
-  "fetched_at": "2026-11-19T12:34:43.100043+00:00",
+  "fetched_at": "2026-12-01T12:44:19.177659+00:00",
   "value": {
    "description": "Rubrik, Inc. provides data security solutions to individuals and businesses worldwide.",
    "gross_margin": 0.7843537892618078,
@@ -15572,7 +15572,7 @@
     "quarter": "2026-07-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-11-30",
+   "next_earnings": "2027-03-11",
    "operating_margin": -0.16828628937883255,
    "operating_margin_change": -0.03230501477075334,
    "profitable": false,
@@ -16484,7 +16484,7 @@
   }
  },
  "fundamentals:SE": {
-  "fetched_at": "2026-11-30T12:36:08.891354+00:00",
+  "fetched_at": "2026-12-01T12:44:20.326142+00:00",
   "value": {
    "description": "Sea Limited, through its subsidiaries, operates as a technology company in Southeast Asia, Latin America, the rest of Asia, and internationally.",
    "gross_margin": 0.4585540399269006,
@@ -16496,7 +16496,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-10",
+   "next_earnings": "2027-03-02",
    "operating_margin": 0.07738860657605831,
    "operating_margin_change": -0.006117743565618797,
    "profitable": true,
@@ -17048,19 +17048,19 @@
   }
  },
  "fundamentals:SMTC": {
-  "fetched_at": "2026-10-20T12:46:08.805334+00:00",
+  "fetched_at": "2026-12-01T12:44:19.820662+00:00",
   "value": {
    "description": "Semtech Corporation provides semiconductor, Internet of Things systems, and cloud connectivity service solutions in the Asia- Pacific, North America, and Europe.",
    "gross_margin": 0.5375243878538981,
    "gross_margin_change": 0.017061736059163723,
    "industry": "Semiconductors",
    "last_earnings": {
-    "eps_actual": 0.71,
-    "eps_estimate": 0.61402,
-    "quarter": "2026-07-31"
+    "eps_actual": 1.17,
+    "eps_estimate": 1.13237,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-11-23",
+   "next_earnings": "2027-03-15",
    "operating_margin": 0.16222493279628866,
    "operating_margin_change": 0.06955712530671757,
    "profitable": true,
@@ -17356,7 +17356,7 @@
   }
  },
  "fundamentals:SPCX": {
-  "fetched_at": "2026-11-19T12:34:43.033866+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744108+00:00",
   "value": {
    "description": "Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally.",
    "gross_margin": 0.6241509433962265,
@@ -17368,7 +17368,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-20",
+   "next_earnings": "2027-02-09",
    "operating_margin": 0.19169811320754718,
    "operating_margin_change": 0.20974264865674094,
    "profitable": true,
@@ -17840,7 +17840,7 @@
   }
  },
  "fundamentals:TECK": {
-  "fetched_at": "2026-11-30T12:36:09.561028+00:00",
+  "fetched_at": "2026-12-01T12:44:19.963872+00:00",
   "value": {
    "description": "Teck Resources Limited engages in research, exploration, development, processing, smelting, refining, and reclamation of mineral properties in Asia, the Americas, and Europe.",
    "gross_margin": 0.3736993579809608,
@@ -17852,7 +17852,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
+   "next_earnings": "2027-02-25",
    "operating_margin": 0.36329422182864735,
    "operating_margin_change": -0.018397872484806177,
    "profitable": true,
@@ -17884,7 +17884,7 @@
   }
  },
  "fundamentals:TEM": {
-  "fetched_at": "2026-11-10T12:32:35.268409+00:00",
+  "fetched_at": "2026-12-01T12:44:20.212682+00:00",
   "value": {
    "description": "Tempus AI, Inc. operates as a healthcare technology company in the United States.",
    "gross_margin": 0.6480608061972557,
@@ -17896,7 +17896,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-02",
+   "next_earnings": "2027-02-23",
    "operating_margin": -0.13817469632135143,
    "operating_margin_change": 0.060297927513246447,
    "profitable": false,
@@ -18632,7 +18632,7 @@
   }
  },
  "fundamentals:TWLO": {
-  "fetched_at": "2026-11-12T12:34:36.148991+00:00",
+  "fetched_at": "2026-12-01T12:44:20.326170+00:00",
   "value": {
    "description": "Twilio Inc., together with its subsidiaries, provides customer engagement platform solutions in the United States and internationally.",
    "gross_margin": 0.4876642796318905,
@@ -18644,7 +18644,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
+   "next_earnings": "2027-02-11",
    "operating_margin": 0.09530398785279724,
    "operating_margin_change": 0.017045125303609035,
    "profitable": true,
@@ -19487,7 +19487,7 @@
   }
  },
  "fundamentals:VALE": {
-  "fetched_at": "2026-11-16T12:42:18.687348+00:00",
+  "fetched_at": "2026-12-01T12:44:20.233499+00:00",
   "value": {
    "description": "Vale S.A., together with its subsidiaries, produces iron ore and nickel in Brazil, Asia, the Middle East, North Africa, Europe, the Americas, and Oceania.",
    "gross_margin": 0.25087272384187187,
@@ -19499,7 +19499,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
+   "next_earnings": "2027-02-11",
    "operating_margin": 0.19303707896971412,
    "operating_margin_change": -0.03243443941474006,
    "profitable": true,
@@ -19726,7 +19726,7 @@
   }
  },
  "fundamentals:VRT": {
-  "fetched_at": "2026-11-19T12:34:43.621333+00:00",
+  "fetched_at": "2026-12-01T12:44:20.056729+00:00",
   "value": {
    "description": "Vertiv Holdings Co designs, manufactures, and services critical digital infrastructure technologies and life cycle services for data centers, communication networks, and commercial and industrial environments in the\u2026",
    "gross_margin": 0.38105175292153587,
@@ -19738,7 +19738,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-28",
+   "next_earnings": "2027-02-10",
    "operating_margin": 0.2298043034687442,
    "operating_margin_change": 0.03498403654146204,
    "profitable": true,
@@ -19814,7 +19814,7 @@
   }
  },
  "fundamentals:VST": {
-  "fetched_at": "2026-11-23T12:35:46.338096+00:00",
+  "fetched_at": "2026-12-01T12:44:20.326161+00:00",
   "value": {
    "description": "Vistra Corp., together with its subsidiaries, operates as an integrated retail electricity and power generation company in the United States.",
    "gross_margin": 0.493776587364109,
@@ -19826,7 +19826,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-06",
+   "next_earnings": "2027-02-25",
    "operating_margin": 0.3111706317945486,
    "operating_margin_change": 0.17350570772185755,
    "profitable": true,
@@ -20078,7 +20078,7 @@
   }
  },
  "fundamentals:WGS": {
-  "fetched_at": "2026-11-23T12:35:47.578327+00:00",
+  "fetched_at": "2026-12-01T12:44:19.946398+00:00",
   "value": {
    "description": "GeneDx Holdings Corp., a genomics company, provides genetic testing services.",
    "gross_margin": 0.699100738418047,
@@ -20090,7 +20090,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-09",
+   "next_earnings": "2027-02-22",
    "operating_margin": -0.07739985865265107,
    "operating_margin_change": 0.05579657616035137,
    "profitable": false,
@@ -20122,7 +20122,7 @@
   }
  },
  "fundamentals:WMB": {
-  "fetched_at": "2026-11-23T12:35:47.963287+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744125+00:00",
   "value": {
    "description": "The Williams Companies, Inc., together with its subsidiaries, operates as an energy infrastructure company primarily in the United States.",
    "gross_margin": 0.6115420415761713,
@@ -20134,7 +20134,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-02",
+   "next_earnings": "2027-02-09",
    "operating_margin": 0.3267142413900093,
    "operating_margin_change": -0.056515368829446966,
    "profitable": true,
@@ -20254,7 +20254,7 @@
   }
  },
  "fundamentals:WPM": {
-  "fetched_at": "2026-11-30T12:36:08.590818+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744035+00:00",
   "value": {
    "description": "Wheaton Precious Metals Corp. operates as a precious metal streaming company.",
    "gross_margin": 0.697784469778447,
@@ -20266,7 +20266,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-03-11",
    "operating_margin": 0.6621595005532994,
    "operating_margin_change": -0.055723928328072825,
    "profitable": true,
@@ -20342,7 +20342,7 @@
   }
  },
  "fundamentals:WULF": {
-  "fetched_at": "2026-11-16T12:42:17.770380+00:00",
+  "fetched_at": "2026-12-01T12:44:19.744077+00:00",
   "value": {
    "description": "TeraWulf Inc., together with its subsidiaries, owns, develops, operates digital infrastructure in the United States.",
    "gross_margin": 0.6695789059425423,
@@ -20354,7 +20354,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-06",
+   "next_earnings": "2027-02-25",
    "operating_margin": -0.9864620228256592,
    "operating_margin_change": 2.141980803363275,
    "profitable": false,
