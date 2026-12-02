@@ -1,6 +1,6 @@
 {
  "cboe_weekly_equities": {
-  "fetched_at": "2026-11-25T12:35:40.204909+00:00",
+  "fetched_at": "2026-12-02T12:43:59.923473+00:00",
   "value": [
    "AA",
    "AAL",
@@ -11,7 +11,6 @@
    "ABNB",
    "ABR",
    "ABT",
-   "ABTC",
    "ABVX",
    "ACHR",
    "ACI",
@@ -360,7 +359,6 @@
    "MU",
    "MVIS",
    "NAK",
-   "NB",
    "NBIS",
    "NCLH",
    "NDAQ",
@@ -419,7 +417,6 @@
    "PNC",
    "POET",
    "PONY",
-   "PPG",
    "PSX",
    "PTON",
    "PURR",
@@ -471,7 +468,6 @@
    "SHAK",
    "SHEL",
    "SHOP",
-   "SIG",
    "SIRI",
    "SKHY",
    "SKYD",

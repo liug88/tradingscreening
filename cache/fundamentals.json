@@ -440,7 +440,7 @@
   }
  },
  "fundamentals:ACMR": {
-  "fetched_at": "2026-11-24T12:35:33.778640+00:00",
+  "fetched_at": "2026-12-02T12:44:19.469746+00:00",
   "value": {
    "description": "ACM Research, Inc., together with its subsidiaries, develops, manufactures, and sells capital equipment in Mainland China and internationally.",
    "gross_margin": 0.41451560702445284,
@@ -452,7 +452,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-25",
    "operating_margin": 0.15101703350947954,
    "operating_margin_change": -0.01880124389826801,
    "profitable": true,
@@ -704,7 +704,7 @@
   }
  },
  "fundamentals:AEHR": {
-  "fetched_at": "2026-11-13T12:33:21.384491+00:00",
+  "fetched_at": "2026-12-02T12:44:19.009175+00:00",
   "value": {
    "description": "Aehr Test Systems, Inc. provides test solutions for testing, burn-in, and semiconductor devices at wafer level, singulated die, and package level in the United States, Asia, Europe, and the Middle East.",
    "gross_margin": 0.4745357045475202,
@@ -716,7 +716,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-02",
+   "next_earnings": "2027-02-04",
    "operating_margin": 0.18320356288060108,
    "operating_margin_change": 0.24723329476273542,
    "profitable": true,
@@ -1656,7 +1656,7 @@
   }
  },
  "fundamentals:APA": {
-  "fetched_at": "2026-11-19T12:34:44.482133+00:00",
+  "fetched_at": "2026-12-02T12:44:19.424812+00:00",
   "value": {
    "description": "APA Corporation, an independent energy company, explores for, develops, and produces natural gas, crude oil, and natural gas liquids.",
    "gross_margin": 0.5290718671000361,
@@ -1668,7 +1668,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-04",
+   "next_earnings": "2027-02-24",
    "operating_margin": 0.4308414590104731,
    "operating_margin_change": -0.12583784988122515,
    "profitable": true,
@@ -2623,6 +2623,50 @@
    "sector": "Healthcare"
   }
  },
+ "fundamentals:BB": {
+  "fetched_at": "2026-12-02T12:44:19.261979+00:00",
+  "value": {
+   "description": "BlackBerry Limited provides intelligent software and services to enterprises and governments worldwide.",
+   "gross_margin": 0.7783221065523577,
+   "gross_margin_change": -0.0045425108446338625,
+   "industry": "Software - Infrastructure",
+   "last_earnings": {
+    "eps_actual": 0.07,
+    "eps_estimate": 0.04,
+    "quarter": "2026-08-31"
+   },
+   "latest_quarter": "2026-08-31",
+   "next_earnings": "2026-12-17",
+   "operating_margin": 0.21004286589099816,
+   "operating_margin_change": 0.1093234414305665,
+   "profitable": true,
+   "revenue_history": [
+    {
+     "quarter": "2025-08-31",
+     "revenue": 129600000.0
+    },
+    {
+     "quarter": "2025-11-30",
+     "revenue": 141800000.0
+    },
+    {
+     "quarter": "2026-02-28",
+     "revenue": 156000000.0
+    },
+    {
+     "quarter": "2026-05-31",
+     "revenue": 152900000.0
+    },
+    {
+     "quarter": "2026-08-31",
+     "revenue": 163300000.0
+    }
+   ],
+   "revenue_qoq": 0.06801831262262925,
+   "revenue_yoy": 0.26003086419753085,
+   "sector": "Technology"
+  }
+ },
  "fundamentals:BBWI": {
   "fetched_at": "2026-11-30T12:36:09.182811+00:00",
   "value": {
@@ -3188,7 +3232,7 @@
   }
  },
  "fundamentals:BP": {
-  "fetched_at": "2026-11-23T12:35:47.020153+00:00",
+  "fetched_at": "2026-12-02T12:44:19.559517+00:00",
   "value": {
    "description": "BP p.l.c., an integrated energy company, engages in the oil and gas business worldwide.",
    "gross_margin": 0.2559832746092779,
@@ -3200,7 +3244,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-30",
+   "next_earnings": "2027-02-09",
    "operating_margin": 0.18367227591046653,
    "operating_margin_change": 0.05297261597269068,
    "profitable": true,
@@ -3936,7 +3980,7 @@
   }
  },
  "fundamentals:CBRS": {
-  "fetched_at": "2026-11-24T12:35:32.445729+00:00",
+  "fetched_at": "2026-12-02T12:44:19.679155+00:00",
   "value": {
    "description": "Cerebras Systems Inc. operates as an artificial intelligence infrastructure company.",
    "gross_margin": 0.1996783818527672,
@@ -3948,7 +3992,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-12",
+   "next_earnings": "2027-03-18",
    "operating_margin": -1.0632800307387256,
    "operating_margin_change": 1.5863951677510864,
    "profitable": false,
@@ -4596,7 +4640,7 @@
   }
  },
  "fundamentals:CLF": {
-  "fetched_at": "2026-11-23T12:35:48.197288+00:00",
+  "fetched_at": "2026-12-02T12:44:19.261997+00:00",
   "value": {
    "description": "Cleveland-Cliffs Inc. operates as a steel producer in the United States and Canada.",
    "gross_margin": 0.08285816108339274,
@@ -4608,7 +4652,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-19",
+   "next_earnings": "2027-02-08",
    "operating_margin": 0.05559515324305061,
    "operating_margin_change": 0.06439729637355195,
    "profitable": true,
@@ -4904,7 +4948,7 @@
   }
  },
  "fundamentals:CNQ": {
-  "fetched_at": "2026-11-30T12:36:09.712064+00:00",
+  "fetched_at": "2026-12-02T12:44:19.582843+00:00",
   "value": {
    "description": "Canadian Natural Resources Limited engages in the acquisition, exploration, development, production, marketing, and sale of crude oil, natural gas, and natural gas liquids (NGLs) in Western Canada, the United Kingdom\u2026",
    "gross_margin": 0.3125998849325577,
@@ -4916,7 +4960,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-03-04",
    "operating_margin": 0.26823499328773254,
    "operating_margin_change": -0.10070888959829044,
    "profitable": true,
@@ -5556,19 +5600,19 @@
   }
  },
  "fundamentals:CRWD": {
-  "fetched_at": "2026-09-15T12:42:52.375507+00:00",
+  "fetched_at": "2026-12-02T12:44:19.313785+00:00",
   "value": {
    "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally.",
    "gross_margin": 0.7457320261037993,
    "gross_margin_change": -0.00724875013572801,
    "industry": "Software - Infrastructure",
    "last_earnings": {
-    "eps_actual": 0.31,
-    "eps_estimate": 0.29141,
-    "quarter": "2026-07-31"
+    "eps_actual": 0.34,
+    "eps_estimate": 0.31141,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-01",
+   "next_earnings": "2027-03-02",
    "operating_margin": -0.022593016370282895,
    "operating_margin_change": -0.0005091829632165,
    "profitable": false,
@@ -6964,7 +7008,7 @@
   }
  },
  "fundamentals:ECHO": {
-  "fetched_at": "2026-11-18T12:34:27.612107+00:00",
+  "fetched_at": "2026-12-02T12:44:19.451292+00:00",
   "value": {
    "description": "EchoStar Corporation provides pay-tv services in the United States, Mexico, Canada, South and Central America, Asia, Africa, Australia, Europe, India, and the Middle East.",
    "gross_margin": 0.42281602432044385,
@@ -6976,7 +7020,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-03",
+   "next_earnings": "2027-03-01",
    "operating_margin": 0.13819393390096407,
    "operating_margin_change": -0.004599293702691687,
    "profitable": true,
@@ -7140,7 +7184,7 @@
   }
  },
  "fundamentals:ENPH": {
-  "fetched_at": "2026-11-11T12:33:43.290906+00:00",
+  "fetched_at": "2026-12-02T12:44:19.724041+00:00",
   "value": {
    "description": "Enphase Energy, Inc., together with its subsidiaries, designs, develops, manufactures, and sells home energy solutions for the solar photovoltaic industry in the United States and internationally.",
    "gross_margin": 0.43336322013847933,
@@ -7152,7 +7196,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-27",
+   "next_earnings": "2027-02-02",
    "operating_margin": 0.021866232114792605,
    "operating_margin_change": -0.1579394241379913,
    "profitable": true,
@@ -7228,7 +7272,7 @@
   }
  },
  "fundamentals:EPD": {
-  "fetched_at": "2026-11-19T12:34:43.930367+00:00",
+  "fetched_at": "2026-12-02T12:44:19.050960+00:00",
   "value": {
    "description": "Enterprise Products Partners L.P. provides midstream energy services to producers and consumers of natural gas, natural gas liquids (NGLs), crude oil, petrochemicals, and refined products.",
    "gross_margin": 0.10937151771785157,
@@ -7240,7 +7284,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
+   "next_earnings": "2027-02-02",
    "operating_margin": 0.10602852685535993,
    "operating_margin_change": -0.011109794891862132,
    "profitable": true,
@@ -8724,7 +8768,7 @@
   }
  },
  "fundamentals:GLXY": {
-  "fetched_at": "2026-11-18T12:34:26.868991+00:00",
+  "fetched_at": "2026-12-02T12:44:19.125626+00:00",
   "value": {
    "description": "Galaxy Digital Inc. engages in the digital asset and data centre infrastructure businesses in North America and internationally.",
    "gross_margin": 0.0024998955304227698,
@@ -8736,7 +8780,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-27",
+   "next_earnings": "2027-02-09",
    "operating_margin": 0.06280993665456458,
    "operating_margin_change": 0.05377063224363169,
    "profitable": true,
@@ -9076,7 +9120,7 @@
   }
  },
  "fundamentals:GTLB": {
-  "fetched_at": "2026-10-02T12:47:35.268940+00:00",
+  "fetched_at": "2026-12-02T12:44:18.923277+00:00",
   "value": {
    "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific.",
    "gross_margin": 0.8405681667330412,
@@ -9084,11 +9128,11 @@
    "industry": "Software - Infrastructure",
    "last_earnings": {
     "eps_actual": 0.24,
-    "eps_estimate": 0.17964,
-    "quarter": "2026-07-31"
+    "eps_estimate": 0.19976,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-01",
+   "next_earnings": "2027-03-02",
    "operating_margin": -0.1988967839750711,
    "operating_margin_change": -0.13927716238496216,
    "profitable": false,
@@ -11188,7 +11232,7 @@
   }
  },
  "fundamentals:LASR": {
-  "fetched_at": "2026-11-16T12:42:17.371358+00:00",
+  "fetched_at": "2026-12-02T12:44:19.519726+00:00",
   "value": {
    "description": "nLIGHT, Inc. engages in the design, development, manufacture, and sale of semiconductor and fiber lasers for aerospace and defense, industrial, and microfabrication applications.",
    "gross_margin": 0.33120941393381503,
@@ -11200,7 +11244,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-25",
    "operating_margin": -0.023819530116725187,
    "operating_margin_change": 0.019369195047033574,
    "profitable": false,
@@ -12236,19 +12280,19 @@
   }
  },
  "fundamentals:MDB": {
-  "fetched_at": "2026-09-15T12:42:52.667264+00:00",
+  "fetched_at": "2026-12-02T12:44:18.955066+00:00",
   "value": {
    "description": "MongoDB, Inc., together with its subsidiaries, provides general purpose database platform worldwide.",
    "gross_margin": 0.7382546422328845,
    "gross_margin_change": 0.016667302787612748,
    "industry": "Software - Infrastructure",
    "last_earnings": {
-    "eps_actual": 1.9,
-    "eps_estimate": 1.60897,
-    "quarter": "2026-07-31"
+    "eps_actual": 1.68,
+    "eps_estimate": 1.61044,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-01",
+   "next_earnings": "2027-03-02",
    "operating_margin": 0.03679838501735614,
    "operating_margin_change": 0.07287084406426604,
    "profitable": true,
@@ -12756,19 +12800,19 @@
   }
  },
  "fundamentals:MRVL": {
-  "fetched_at": "2026-09-11T20:21:46.420945+00:00",
+  "fetched_at": "2026-12-02T12:44:19.165970+00:00",
   "value": {
    "description": "Marvell Technology, Inc., together with its subsidiaries, provides data infrastructure semiconductor solutions and spanning the data center core to network edge in the United States, Argentina, China, India, Israel\u2026",
    "gross_margin": 0.5313766290658197,
    "gross_margin_change": 0.00991083371467405,
    "industry": "Semiconductors",
    "last_earnings": {
-    "eps_actual": 0.94,
-    "eps_estimate": 0.93077,
-    "quarter": "2026-07-31"
+    "eps_actual": 1.11,
+    "eps_estimate": 1.10098,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-01",
+   "next_earnings": "2027-03-04",
    "operating_margin": 0.16679443653488119,
    "operating_margin_change": 0.021993377721083507,
    "profitable": true,
@@ -13064,7 +13108,7 @@
   }
  },
  "fundamentals:NCLH": {
-  "fetched_at": "2026-11-06T12:33:11.370716+00:00",
+  "fetched_at": "2026-12-02T12:44:19.724021+00:00",
   "value": {
    "description": "Norwegian Cruise Line Holdings Ltd., together with its subsidiaries, operates as a cruise company in North America, Europe, the Asia-Pacific, and internationally.",
    "gross_margin": 0.4340678228958352,
@@ -13076,7 +13120,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
+   "next_earnings": "2027-03-01",
    "operating_margin": 0.21185076641725176,
    "operating_margin_change": 0.07425525579519812,
    "profitable": true,
@@ -14244,7 +14288,7 @@
   }
  },
  "fundamentals:OUST": {
-  "fetched_at": "2026-11-13T12:33:20.692380+00:00",
+  "fetched_at": "2026-12-02T12:44:19.009200+00:00",
   "value": {
    "description": "Ouster, Inc. engages in the production and sale of lidar sensor kits for the automotive, industrial, robotics, and smart infrastructure industries in the Americas, the Asia-Pacific, Europe, the Middle East, and Africa.",
    "gross_margin": 0.4257732827644332,
@@ -14256,7 +14300,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-03",
+   "next_earnings": "2027-03-01",
    "operating_margin": -0.32465233881163086,
    "operating_margin_change": 0.042297465310948135,
    "profitable": false,
@@ -15428,7 +15472,7 @@
   }
  },
  "fundamentals:QXO": {
-  "fetched_at": "2026-11-30T12:36:09.270418+00:00",
+  "fetched_at": "2026-12-02T12:44:19.679187+00:00",
   "value": {
    "description": "QXO, Inc. distributes roofing, waterproofing and complementary building products in the United States and Canada.",
    "gross_margin": 0.2819203268641471,
@@ -15440,7 +15484,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-12",
+   "next_earnings": "2027-03-03",
    "operating_margin": 0.00040858018386108274,
    "operating_margin_change": 0.01334758203228992,
    "profitable": true,
@@ -16000,7 +16044,7 @@
   }
  },
  "fundamentals:RKLB": {
-  "fetched_at": "2026-11-16T12:42:16.852039+00:00",
+  "fetched_at": "2026-12-02T12:44:19.313807+00:00",
   "value": {
    "description": "Rocket Lab Corporation, a space company, provides launch services and space systems solutions in the United States, Canada, Japan, and internationally.",
    "gross_margin": 0.3362941224788488,
@@ -16012,7 +16056,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-09",
+   "next_earnings": "2027-02-25",
    "operating_margin": -0.29566447874429685,
    "operating_margin_change": -0.04994745875848089,
    "profitable": false,
@@ -16660,7 +16704,7 @@
   }
  },
  "fundamentals:SHOP": {
-  "fetched_at": "2026-11-23T12:35:48.069915+00:00",
+  "fetched_at": "2026-12-02T12:44:19.091900+00:00",
   "value": {
    "description": "Shopify Inc., a commerce technology company, provides tools to start, scale, market, and run a business of various sizes in Canada, the United States, Europe, the Middle East, Africa, the Asia Pacific, and Latin America.",
    "gross_margin": 0.47594869053981825,
@@ -16672,7 +16716,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-03",
+   "next_earnings": "2027-02-10",
    "operating_margin": 0.18385889898450028,
    "operating_margin_change": 0.008307684918075486,
    "profitable": true,
@@ -19575,7 +19619,7 @@
   }
  },
  "fundamentals:VG": {
-  "fetched_at": "2026-11-20T12:34:38.195989+00:00",
+  "fetched_at": "2026-12-02T12:44:19.183668+00:00",
   "value": {
    "description": "Venture Global, Inc., a liquefied natural gas (LNG) company, engages in the ownership, development, construction, and operation of LNG production facilities and associated infrastructure in the United States, Germany\u2026",
    "gross_margin": 0.5769554247266611,
@@ -19587,7 +19631,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-10",
+   "next_earnings": "2027-03-01",
    "operating_margin": 0.4825483599663583,
    "operating_margin_change": 0.0046103957898619985,
    "profitable": true,
@@ -20638,7 +20682,7 @@
   }
  },
  "fundamentals:XYZ": {
-  "fetched_at": "2026-11-11T12:33:42.337190+00:00",
+  "fetched_at": "2026-12-02T12:44:19.424833+00:00",
   "value": {
    "description": "Block, Inc., together with its subsidiaries, builds ecosystems focused on commerce and financial products and services in the United States and internationally.",
    "gross_margin": 0.48148536192217145,
@@ -20650,7 +20694,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-03",
+   "next_earnings": "2027-03-01",
    "operating_margin": 0.1533177495055704,
    "operating_margin_change": -0.0026763312057113686,
    "profitable": true,
