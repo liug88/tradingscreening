@@ -2184,7 +2184,7 @@
   }
  },
  "fundamentals:AVAV": {
-  "fetched_at": "2026-09-15T12:42:51.696910+00:00",
+  "fetched_at": "2026-12-03T12:44:49.479894+00:00",
   "value": {
    "description": "AeroVironment, Inc., a defense technology provider, designs, develops, produces, delivers, and supports a portfolio of robotic systems and related services for government agencies and businesses in the United States and\u2026",
    "gross_margin": 0.25931653104122876,
@@ -2196,7 +2196,7 @@
     "quarter": "2026-07-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-02",
+   "next_earnings": "2026-12-08",
    "operating_margin": -0.02262482049574393,
    "operating_margin_change": -0.11137104876935305,
    "profitable": false,
@@ -2492,27 +2492,23 @@
   }
  },
  "fundamentals:BABA": {
-  "fetched_at": "2026-09-21T12:41:26.133648+00:00",
+  "fetched_at": "2026-12-03T12:44:49.479904+00:00",
   "value": {
    "description": "Alibaba Group Holding Limited, through its subsidiaries, provides technology infrastructure and marketing reach to help merchants, brands, retailers, and other businesses in the People's Republic of China and\u2026",
-   "gross_margin": 0.3824348492115723,
-   "gross_margin_change": 0.037344866468536686,
+   "gross_margin": 0.37950566995311563,
+   "gross_margin_change": -0.002929179258456649,
    "industry": "Internet Retail",
    "last_earnings": {
-    "eps_actual": 8.52,
-    "eps_estimate": 10.82038,
-    "quarter": "2026-06-30"
+    "eps_actual": 8.1,
+    "eps_estimate": 11.02539,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-11-24",
-   "operating_margin": 0.07294583068417158,
-   "operating_margin_change": 0.07643009397614299,
+   "latest_quarter": "2026-09-30",
+   "next_earnings": "2027-02-17",
+   "operating_margin": 0.10723374791451058,
+   "operating_margin_change": 0.034287917230339,
    "profitable": true,
    "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 247652000000.0
-    },
     {
      "quarter": "2025-09-30",
      "revenue": 247795000000.0
@@ -2528,10 +2524,14 @@
     {
      "quarter": "2026-06-30",
      "revenue": 268953000000.0
+    },
+    {
+     "quarter": "2026-09-30",
+     "revenue": 271519000000.0
     }
    ],
-   "revenue_qoq": 0.10507436929903857,
-   "revenue_yoy": 0.0860118230420106,
+   "revenue_qoq": 0.009540700419775838,
+   "revenue_yoy": 0.0957404305978733,
    "sector": "Consumer Cyclical"
   }
  },
@@ -3012,7 +3012,7 @@
   }
  },
  "fundamentals:BKNG": {
-  "fetched_at": "2026-11-13T12:33:20.521677+00:00",
+  "fetched_at": "2026-12-03T12:44:49.325825+00:00",
   "value": {
    "description": "Booking Holdings Inc., together with its subsidiaries, provides online and traditional travel and restaurant reservations and related services in the United States, the Netherlands, the United Kingdom, and\u2026",
    "gross_margin": null,
@@ -3024,7 +3024,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-03",
+   "next_earnings": "2027-02-24",
    "operating_margin": 0.3843472394017767,
    "operating_margin_change": 0.04430371383050358,
    "profitable": true,
@@ -5864,7 +5864,7 @@
   }
  },
  "fundamentals:CVS": {
-  "fetched_at": "2026-11-19T12:34:43.831772+00:00",
+  "fetched_at": "2026-12-03T12:44:49.355685+00:00",
   "value": {
    "description": "CVS Health Corporation provides health solutions in the United States.",
    "gross_margin": 0.13743669222040794,
@@ -5876,7 +5876,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-04",
+   "next_earnings": "2027-02-09",
    "operating_margin": 0.032896982444487494,
    "operating_margin_change": -0.011430796171105928,
    "profitable": true,
@@ -9692,7 +9692,7 @@
   }
  },
  "fundamentals:HSBC": {
-  "fetched_at": "2026-11-23T12:35:47.308277+00:00",
+  "fetched_at": "2026-12-03T12:44:49.479884+00:00",
   "value": {
    "description": "HSBC Holdings plc engages in the provision of banking and financial products and services worldwide.",
    "gross_margin": null,
@@ -9704,7 +9704,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-10-27",
+   "next_earnings": "2027-02-23",
    "operating_margin": null,
    "operating_margin_change": null,
    "profitable": null,
@@ -9780,7 +9780,7 @@
   }
  },
  "fundamentals:HUM": {
-  "fetched_at": "2026-11-23T12:35:46.602267+00:00",
+  "fetched_at": "2026-12-03T12:44:49.479864+00:00",
   "value": {
    "description": "Humana Inc. provides medical and specialty insurance products in the United States.",
    "gross_margin": null,
@@ -9792,7 +9792,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-06",
+   "next_earnings": "2027-02-10",
    "operating_margin": null,
    "operating_margin_change": null,
    "profitable": null,
@@ -15868,7 +15868,7 @@
   }
  },
  "fundamentals:RGTI": {
-  "fetched_at": "2026-11-13T12:33:21.782841+00:00",
+  "fetched_at": "2026-12-03T12:44:49.325848+00:00",
   "value": {
    "description": "Rigetti Computing, Inc., through its subsidiaries, builds and operates quantum computers and the superconducting quantum processors the United States, the United Kingdom, rest of Europe, Asia, and internationally.",
    "gross_margin": 0.6073706591070163,
@@ -15880,7 +15880,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-10",
+   "next_earnings": "2027-03-04",
    "operating_margin": -23.519489723600284,
    "operating_margin_change": -18.057831490824885,
    "profitable": false,
@@ -16349,6 +16349,50 @@
    "revenue_qoq": 0.05538988711653792,
    "revenue_yoy": 0.205621368964791,
    "sector": "Technology"
+  }
+ },
+ "fundamentals:SA": {
+  "fetched_at": "2026-12-03T12:44:49.539879+00:00",
+  "value": {
+   "description": "Seabridge Gold Inc., together with its subsidiaries, engages in the acquisition and exploration of gold properties in North America.",
+   "gross_margin": null,
+   "gross_margin_change": null,
+   "industry": "Gold",
+   "last_earnings": {
+    "eps_actual": 0.04208,
+    "eps_estimate": -0.051,
+    "quarter": "2026-09-30"
+   },
+   "latest_quarter": "2026-09-30",
+   "next_earnings": "2027-03-25",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [
+    {
+     "quarter": "2025-09-30",
+     "revenue": 0.0
+    },
+    {
+     "quarter": "2025-12-31",
+     "revenue": 0.0
+    },
+    {
+     "quarter": "2026-03-31",
+     "revenue": 0.0
+    },
+    {
+     "quarter": "2026-06-30",
+     "revenue": 0.0
+    },
+    {
+     "quarter": "2026-09-30",
+     "revenue": 0.0
+    }
+   ],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
+   "sector": "Basic Materials"
   }
  },
  "fundamentals:SAP": {
@@ -17180,19 +17224,19 @@
   }
  },
  "fundamentals:SNOW": {
-  "fetched_at": "2026-09-15T12:42:52.666139+00:00",
+  "fetched_at": "2026-12-03T12:44:49.355663+00:00",
   "value": {
    "description": "Snowflake Inc. provides a cloud-based data platform for various organizations in the United States and internationally.",
    "gross_margin": 0.6702370646880352,
    "gross_margin_change": 0.004181251075621839,
    "industry": "Software - Application",
    "last_earnings": {
-    "eps_actual": 0.62,
-    "eps_estimate": 0.44698,
-    "quarter": "2026-07-31"
+    "eps_actual": 0.57,
+    "eps_estimate": 0.59808,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-02",
+   "next_earnings": "2027-02-24",
    "operating_margin": -0.17000788082180357,
    "operating_margin_change": 0.06447485796626301,
    "profitable": false,
