@@ -1180,7 +1180,7 @@
   }
  },
  "fundamentals:ALB": {
-  "fetched_at": "2026-11-12T12:34:36.597599+00:00",
+  "fetched_at": "2026-12-04T12:35:59.861801+00:00",
   "value": {
    "description": "Albemarle Corporation provides energy storage solutions worldwide.",
    "gross_margin": 0.1936286014331365,
@@ -1192,7 +1192,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-04",
+   "next_earnings": "2027-02-10",
    "operating_margin": 0.10057195397325473,
    "operating_margin_change": -0.16345464366010198,
    "profitable": true,
@@ -1568,7 +1568,7 @@
   }
  },
  "fundamentals:ANET": {
-  "fetched_at": "2026-11-20T12:34:38.204146+00:00",
+  "fetched_at": "2026-12-04T12:35:59.777211+00:00",
   "value": {
    "description": "Arista Networks, Inc. engages in the development, marketing, and sale of data-driven, client to cloud networking solutions for AI, data center, campus, and routing environments in the Americas, Europe, the Middle East\u2026",
    "gross_margin": 0.6358541119860017,
@@ -1576,11 +1576,11 @@
    "industry": "Computer Hardware",
    "last_earnings": {
     "eps_actual": 1.2,
-    "eps_estimate": 1.07891,
+    "eps_estimate": 1.08117,
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-03",
+   "next_earnings": "2027-02-09",
    "operating_margin": 0.4490376202974628,
    "operating_margin_change": -0.004893927615703841,
    "profitable": true,
@@ -4244,7 +4244,7 @@
   }
  },
  "fundamentals:CEG": {
-  "fetched_at": "2026-11-18T12:34:27.520358+00:00",
+  "fetched_at": "2026-12-04T12:35:59.751990+00:00",
   "value": {
    "description": "Constellation Energy Corporation produces and sells energy products and services in the United States.",
    "gross_margin": 0.33078534031413614,
@@ -4256,7 +4256,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-09",
+   "next_earnings": "2027-02-24",
    "operating_margin": 0.25801047120418846,
    "operating_margin_change": 0.26427379743020124,
    "profitable": true,
@@ -7712,7 +7712,7 @@
   }
  },
  "fundamentals:FDX": {
-  "fetched_at": "2026-10-30T12:37:25.272375+00:00",
+  "fetched_at": "2026-12-04T12:35:59.779948+00:00",
   "value": {
    "description": "FedEx Corporation, together with its subsidiaries, provides transportation, e-commerce, and business services in the United States and internationally.",
    "gross_margin": 0.20791949245241742,
@@ -7724,7 +7724,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-28",
+   "next_earnings": "2027-02-02",
    "operating_margin": 0.04668562677751039,
    "operating_margin_change": -0.03685098297175981,
    "profitable": true,
@@ -8152,7 +8152,7 @@
   }
  },
  "fundamentals:FSLR": {
-  "fetched_at": "2026-11-06T12:33:09.340547+00:00",
+  "fetched_at": "2026-12-04T12:35:59.874626+00:00",
   "value": {
    "description": "First Solar, Inc., a solar technology company, provides photovoltaic (PV) solar energy solutions in the United States, France, India, Chile, and internationally.",
    "gross_margin": 0.5792827571864012,
@@ -8164,7 +8164,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
+   "next_earnings": "2027-02-23",
    "operating_margin": 0.4436526350679483,
    "operating_margin_change": 0.017228676567939305,
    "profitable": true,
@@ -10044,34 +10044,30 @@
   }
  },
  "fundamentals:INFQ": {
-  "fetched_at": "2026-09-18T12:41:59.481700+00:00",
+  "fetched_at": "2026-12-04T12:35:59.634378+00:00",
   "value": {
    "description": "Infleqtion, Inc. engages in the development and commercialization of quantum technology products in the United States, Europe, and Asia.",
-   "gross_margin": 0.16006795686216577,
-   "gross_margin_change": -0.05037491387031495,
+   "gross_margin": -0.12252705213684556,
+   "gross_margin_change": -0.28259500899901135,
    "industry": "Software - Infrastructure",
    "last_earnings": {
-    "eps_actual": -0.0538,
-    "eps_estimate": -0.05,
-    "quarter": "2026-06-30"
+    "eps_actual": -0.0782,
+    "eps_estimate": -0.055,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-11-12",
-   "operating_margin": -2.2054956418968827,
-   "operating_margin_change": 1.3432835569193102,
+   "latest_quarter": "2026-09-30",
+   "next_earnings": "2027-03-31",
+   "operating_margin": -3.768608591102853,
+   "operating_margin_change": -1.56311294920597,
    "profitable": false,
    "revenue_history": [
-    {
-     "quarter": "2025-03-31",
-     "revenue": 8303000.0
-    },
     {
      "quarter": "2025-06-30",
      "revenue": 5277000.0
     },
     {
      "quarter": "2025-09-30",
-     "revenue": 8202000.0
+     "revenue": 7311000.0
     },
     {
      "quarter": "2026-03-31",
@@ -10080,10 +10076,14 @@
     {
      "quarter": "2026-06-30",
      "revenue": 13538000.0
+    },
+    {
+     "quarter": "2026-09-30",
+     "revenue": 9149000.0
     }
    ],
-   "revenue_qoq": 0.43092696332311586,
-   "revenue_yoy": 0.630495001806576,
+   "revenue_qoq": -0.32419855222337124,
+   "revenue_yoy": 0.7337502368770135,
    "sector": "Technology"
   }
  },
@@ -10264,19 +10264,19 @@
   }
  },
  "fundamentals:IOT": {
-  "fetched_at": "2026-09-15T12:42:51.898433+00:00",
+  "fetched_at": "2026-12-04T12:35:59.658137+00:00",
   "value": {
    "description": "Samsara Inc. provides solutions to connect physical operations data to its connected operations platform in the United States and internationally.",
    "gross_margin": 0.772133027297384,
    "gross_margin_change": 0.01793541805512555,
    "industry": "Software - Infrastructure",
    "last_earnings": {
-    "eps_actual": 0.2,
-    "eps_estimate": 0.15704,
-    "quarter": "2026-07-31"
+    "eps_actual": 0.24,
+    "eps_estimate": 0.18847,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-03",
+   "next_earnings": "2027-03-04",
    "operating_margin": 0.00958820856861322,
    "operating_margin_change": -0.005437561828426318,
    "profitable": true,
@@ -14332,7 +14332,7 @@
   }
  },
  "fundamentals:OWL": {
-  "fetched_at": "2026-11-04T12:33:12.499445+00:00",
+  "fetched_at": "2026-12-04T12:35:59.593394+00:00",
   "value": {
    "description": "Blue Owl Capital Inc. operates as an alternative asset manager in the United States.",
    "gross_margin": 0.5191691329905485,
@@ -14344,7 +14344,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
+   "next_earnings": "2027-02-04",
    "operating_margin": 0.18320560524022014,
    "operating_margin_change": 0.028619998934148322,
    "profitable": true,
@@ -15384,27 +15384,23 @@
   }
  },
  "fundamentals:QBTS": {
-  "fetched_at": "2026-11-12T12:34:36.568712+00:00",
+  "fetched_at": "2026-12-04T12:35:59.658148+00:00",
   "value": {
    "description": "D-Wave Quantum Inc. engages in the development and delivery of quantum computing systems, software, and services worldwide.",
-   "gross_margin": 0.5539661898569571,
-   "gross_margin_change": -0.08214297739286791,
+   "gross_margin": 0.5286948814535786,
+   "gross_margin_change": -0.025271308403378545,
    "industry": "Computer Hardware",
    "last_earnings": {
     "eps_actual": -0.13,
     "eps_estimate": -0.1,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-11-10",
-   "operating_margin": -17.320546163849155,
-   "operating_margin_change": 1.8281592245343283,
+   "latest_quarter": "2026-09-30",
+   "next_earnings": "2027-02-25",
+   "operating_margin": -11.85065366718369,
+   "operating_margin_change": 5.469892496665464,
    "profitable": false,
    "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 3095000.0
-    },
     {
      "quarter": "2025-09-30",
      "revenue": 3739000.0
@@ -15420,10 +15416,14 @@
     {
      "quarter": "2026-06-30",
      "revenue": 3076000.0
+    },
+    {
+     "quarter": "2026-09-30",
+     "revenue": 4513000.0
     }
    ],
-   "revenue_qoq": 0.07627711686494054,
-   "revenue_yoy": -0.006138933764135657,
+   "revenue_qoq": 0.46716514954486343,
+   "revenue_yoy": 0.20700722118213433,
    "sector": "Technology"
   }
  },
@@ -17576,7 +17576,7 @@
   }
  },
  "fundamentals:SRPT": {
-  "fetched_at": "2026-11-25T12:35:55.849001+00:00",
+  "fetched_at": "2026-12-04T12:35:59.913513+00:00",
   "value": {
    "description": "Sarepta Therapeutics, Inc., a commercial-stage biopharmaceutical company, focuses on the discovery and development of RNA-targeted therapeutics, siRNA platform, gene therapy, and other genetic therapeutic modalities for\u2026",
    "gross_margin": 0.505673251151826,
@@ -17588,7 +17588,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-24",
    "operating_margin": -0.023705195476083712,
    "operating_margin_change": -0.1540251199124091,
    "profitable": false,
@@ -20858,7 +20858,7 @@
   }
  },
  "fundamentals:ZM": {
-  "fetched_at": "2026-11-25T12:35:57.103783+00:00",
+  "fetched_at": "2026-12-04T12:35:59.724273+00:00",
   "value": {
    "description": "Zoom Communications, Inc. provides an Artificial Intelligence-first open work platform for human connection in the Americas, the Asia Pacific, Europe, the Middle East, and Africa.",
    "gross_margin": 0.7715955863412404,
@@ -20870,7 +20870,7 @@
     "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-11-23",
+   "next_earnings": "2027-02-25",
    "operating_margin": 0.24609443814167836,
    "operating_margin_change": -0.004487883493567935,
    "profitable": true,
