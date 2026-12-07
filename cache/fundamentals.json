@@ -1612,19 +1612,19 @@
   }
  },
  "fundamentals:ANF": {
-  "fetched_at": "2026-10-06T12:46:44.905589+00:00",
+  "fetched_at": "2026-12-07T12:36:30.911124+00:00",
   "value": {
    "description": "Abercrombie & Fitch Co., through its subsidiaries, operates as an omnichannel retailer in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific.",
    "gross_margin": 0.7109716749730992,
    "gross_margin_change": 0.08251970647905937,
    "industry": "Apparel Retail",
    "last_earnings": {
-    "eps_actual": 4.17,
-    "eps_estimate": 1.96764,
-    "quarter": "2026-07-31"
+    "eps_actual": 3.82,
+    "eps_estimate": 3.14802,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-11-25",
+   "next_earnings": "2027-03-03",
    "operating_margin": 0.199496482562018,
    "operating_margin_change": 0.1197736186548013,
    "profitable": true,
@@ -6348,19 +6348,19 @@
   }
  },
  "fundamentals:DG": {
-  "fetched_at": "2026-11-02T12:32:59.207116+00:00",
+  "fetched_at": "2026-12-07T12:36:30.911099+00:00",
   "value": {
    "description": "Dollar General Corporation, a discount retailer, provides various merchandise products in the southern, southwestern, midwestern, and eastern United States.",
    "gross_margin": 0.32602277336989544,
    "gross_margin_change": 0.009856734080809004,
    "industry": "Discount Stores",
    "last_earnings": {
-    "eps_actual": 2.48,
-    "eps_estimate": 2.00768,
-    "quarter": "2026-07-31"
+    "eps_actual": 1.49,
+    "eps_estimate": 1.4144,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-03",
+   "next_earnings": "2027-03-11",
    "operating_margin": 0.06812560781833737,
    "operating_margin_change": 0.008932312948093518,
    "profitable": true,
@@ -6744,19 +6744,19 @@
   }
  },
  "fundamentals:DOCU": {
-  "fetched_at": "2026-11-19T12:34:43.964253+00:00",
+  "fetched_at": "2026-12-07T12:36:30.807305+00:00",
   "value": {
    "description": "DocuSign, Inc. provides electronic signature solution in the United States and internationally.",
    "gross_margin": 0.7968908793188892,
    "gross_margin_change": 0.0031818692193391618,
    "industry": "Software - Application",
    "last_earnings": {
-    "eps_actual": 1.16,
-    "eps_estimate": 1.08564,
-    "quarter": "2026-07-31"
+    "eps_actual": 1.25,
+    "eps_estimate": 1.17892,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-03",
+   "next_earnings": "2027-03-16",
    "operating_margin": 0.13430949156490582,
    "operating_margin_change": 0.00024022202074061583,
    "profitable": true,
@@ -6832,7 +6832,7 @@
   }
  },
  "fundamentals:DUOL": {
-  "fetched_at": "2026-11-17T12:34:52.789574+00:00",
+  "fetched_at": "2026-12-07T12:36:30.807324+00:00",
   "value": {
    "description": "Duolingo, Inc. operates as a mobile learning platform in the United States, the United Kingdom, and internationally.",
    "gross_margin": 0.7285660195400104,
@@ -6840,11 +6840,11 @@
    "industry": "Software - Application",
    "last_earnings": {
     "eps_actual": 1.31861,
-    "eps_estimate": 1.585,
+    "eps_estimate": 1.573,
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-03",
+   "next_earnings": "2027-02-25",
    "operating_margin": 0.07830243327821053,
    "operating_margin_change": -0.035433686860906394,
    "profitable": true,
@@ -8020,7 +8020,7 @@
   }
  },
  "fundamentals:FLY": {
-  "fetched_at": "2026-11-18T12:34:27.626858+00:00",
+  "fetched_at": "2026-12-07T12:36:30.807337+00:00",
   "value": {
    "description": "Firefly Aerospace Inc. operates as a space and defense technology company and provides mission solutions for national security, government, and commercial customers in United States.",
    "gross_margin": 0.22855568204405413,
@@ -8032,7 +8032,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-10",
+   "next_earnings": "2027-03-18",
    "operating_margin": -0.9177463363509876,
    "operating_margin_change": -0.10881896366334365,
    "profitable": false,
@@ -9824,7 +9824,7 @@
   }
  },
  "fundamentals:HUT": {
-  "fetched_at": "2026-11-19T12:34:43.746881+00:00",
+  "fetched_at": "2026-12-07T12:36:31.025578+00:00",
   "value": {
    "description": "Hut 8 Corp., together with its subsidiaries, operates as an energy infrastructure platform that integrates power, digital infrastructure, and compute at scale to fuel energy-intensive use cases in the United States and\u2026",
    "gross_margin": 0.574721053594293,
@@ -9836,7 +9836,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-04",
+   "next_earnings": "2027-02-25",
    "operating_margin": -1.3909330106513205,
    "operating_margin_change": -0.48656638491064896,
    "profitable": false,
@@ -11056,27 +11056,23 @@
   }
  },
  "fundamentals:KR": {
-  "fetched_at": "2026-09-14T12:43:45.966287+00:00",
+  "fetched_at": "2026-12-07T12:36:30.911112+00:00",
   "value": {
    "description": "The Kroger Co. operates as a food and drug retailer in the United States.",
-   "gross_margin": 0.23043732789835433,
-   "gross_margin_change": -0.003486358206757245,
+   "gross_margin": 0.2269720689754773,
+   "gross_margin_change": -0.0034652589228770236,
    "industry": "Grocery Stores",
    "last_earnings": {
-    "eps_actual": 1.09,
-    "eps_estimate": 1.05256,
-    "quarter": "2026-07-31"
+    "eps_actual": 1.23,
+    "eps_estimate": 1.1635,
+    "quarter": "2026-10-31"
    },
-   "latest_quarter": "2026-04-30",
-   "next_earnings": "2026-12-03",
-   "operating_margin": 0.03050671060905011,
-   "operating_margin_change": -0.005375218836594239,
+   "latest_quarter": "2026-07-31",
+   "next_earnings": "2027-03-04",
+   "operating_margin": 0.02804656133560556,
+   "operating_margin_change": -0.00246014927344455,
    "profitable": true,
    "revenue_history": [
-    {
-     "quarter": "2025-04-30",
-     "revenue": 45118000000.0
-    },
     {
      "quarter": "2025-07-31",
      "revenue": 33940000000.0
@@ -11092,10 +11088,14 @@
     {
      "quarter": "2026-04-30",
      "revenue": 46121000000.0
+    },
+    {
+     "quarter": "2026-07-31",
+     "revenue": 34621000000.0
     }
    ],
-   "revenue_qoq": 0.32817854571634264,
-   "revenue_yoy": 0.022230595327807023,
+   "revenue_qoq": -0.24934411656295397,
+   "revenue_yoy": 0.020064820271066486,
    "sector": "Consumer Defensive"
   }
  },
@@ -12668,7 +12668,7 @@
   }
  },
  "fundamentals:MP": {
-  "fetched_at": "2026-11-20T12:34:38.067896+00:00",
+  "fetched_at": "2026-12-07T12:36:31.025591+00:00",
   "value": {
    "description": "MP Materials Corp., together with its subsidiaries, produces rare earth materials in the Western Hemisphere.",
    "gross_margin": 0.17538180217398666,
@@ -12680,7 +12680,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
+   "next_earnings": "2027-02-25",
    "operating_margin": -0.05354373370356574,
    "operating_margin_change": 0.10869241709374278,
    "profitable": false,
@@ -17180,7 +17180,7 @@
   }
  },
  "fundamentals:SNDK": {
-  "fetched_at": "2026-11-23T12:35:47.330499+00:00",
+  "fetched_at": "2026-12-07T12:36:30.780490+00:00",
   "value": {
    "description": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally.",
    "gross_margin": 0.8501495784607016,
@@ -17192,7 +17192,7 @@
     "quarter": "2026-09-30"
    },
    "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
+   "next_earnings": "2027-02-10",
    "operating_margin": 0.7959387181579186,
    "operating_margin_change": 0.010997279228749601,
    "profitable": true,
@@ -18808,27 +18808,23 @@
   }
  },
  "fundamentals:TXRH": {
-  "fetched_at": "2026-09-11T20:21:47.846549+00:00",
+  "fetched_at": "2026-12-07T12:36:31.025554+00:00",
   "value": {
    "description": "Texas Roadhouse, Inc., together with its subsidiaries, operates casual dining restaurants in the United States and internationally.",
-   "gross_margin": 0.16796847097815684,
-   "gross_margin_change": 0.0020906606392200877,
+   "gross_margin": 0.1499033103337796,
+   "gross_margin_change": -0.018065160644377243,
    "industry": "Restaurants",
    "last_earnings": {
-    "eps_actual": 1.85,
-    "eps_estimate": 1.82507,
-    "quarter": "2026-06-30"
+    "eps_actual": 1.36,
+    "eps_estimate": 1.46173,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-11-05",
-   "operating_margin": 0.08508514407348676,
-   "operating_margin_change": -0.008583839973450288,
+   "latest_quarter": "2026-09-30",
+   "next_earnings": "2027-02-18",
+   "operating_margin": 0.06775523592659977,
+   "operating_margin_change": -0.017329908146886994,
    "profitable": true,
    "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 1512054000.0
-    },
     {
      "quarter": "2025-09-30",
      "revenue": 1436342000.0
@@ -18844,10 +18840,14 @@
     {
      "quarter": "2026-06-30",
      "revenue": 1679976000.0
+    },
+    {
+     "quarter": "2026-09-30",
+     "revenue": 1573074000.0
     }
    ],
-   "revenue_qoq": 0.02866212007842428,
-   "revenue_yoy": 0.11105555753961172,
+   "revenue_qoq": -0.06363305190074142,
+   "revenue_yoy": 0.09519459850091416,
    "sector": "Consumer Cyclical"
   }
  },
@@ -19047,19 +19047,19 @@
   }
  },
  "fundamentals:ULTA": {
-  "fetched_at": "2026-09-30T12:51:41.336766+00:00",
+  "fetched_at": "2026-12-07T12:36:30.911076+00:00",
   "value": {
    "description": "Ulta Beauty, Inc. operates as a specialty beauty retailer in the United States, Mexico, and Kuwait.",
    "gross_margin": 0.3910008841523272,
    "gross_margin_change": -0.009655656266534973,
    "industry": "Specialty Retail",
    "last_earnings": {
-    "eps_actual": 6.55,
-    "eps_estimate": 6.2022,
-    "quarter": "2026-07-31"
+    "eps_actual": 5.9,
+    "eps_estimate": 5.67081,
+    "quarter": "2026-10-31"
    },
    "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-03",
+   "next_earnings": "2027-03-11",
    "operating_margin": 0.12655105485565654,
    "operating_margin_change": -0.016603645246149573,
    "profitable": true,
