@@ -2580,46 +2580,25 @@
   }
  },
  "fundamentals:BAX": {
-  "fetched_at": "2026-11-12T12:34:35.800023+00:00",
+  "fetched_at": "2026-12-08T12:35:38.753367+00:00",
   "value": {
    "description": "Baxter International Inc., through its subsidiaries, provides a portfolio of healthcare products in the United States.",
-   "gross_margin": 0.334005376344086,
-   "gross_margin_change": -0.014643272304562638,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Medical Instruments & Supplies",
    "last_earnings": {
     "eps_actual": 0.58,
     "eps_estimate": 0.51823,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
-   "operating_margin": 0.07560483870967742,
-   "operating_margin_change": 0.00229402789886661,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 2835000000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 2974000000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 2701000000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 2960000000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 2976000000.0
-    }
-   ],
-   "revenue_qoq": 0.00540540540540535,
-   "revenue_yoy": 0.04973544973544963,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-11",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Healthcare"
   }
  },
@@ -2844,46 +2823,25 @@
   }
  },
  "fundamentals:BIDU": {
-  "fetched_at": "2026-09-18T12:41:59.544680+00:00",
+  "fetched_at": "2026-12-08T12:35:38.709813+00:00",
   "value": {
    "description": "Baidu, Inc. provides internet content, value-added telecommunication-based, internet map, and online audio and video services in the People's Republic of China.",
-   "gross_margin": 0.39032721468475656,
-   "gross_margin_change": 0.001052078285691871,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Internet Content & Information",
    "last_earnings": {
-    "eps_actual": 7.22,
-    "eps_estimate": 9.83686,
-    "quarter": "2026-06-30"
+    "eps_actual": 6.78,
+    "eps_estimate": 6.16243,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-11-18",
-   "operating_margin": 0.09653631284916202,
-   "operating_margin_change": -0.0030116216792869244,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 32713000000.0
-    },
-    {
-     "quarter": "2025-09-30",
-     "revenue": 31174000000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 32740000000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 32075000000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 31325000000.0
-    }
-   ],
-   "revenue_qoq": -0.023382696804364778,
-   "revenue_yoy": -0.04242961513771282,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-25",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Communication Services"
   }
  },
@@ -3496,46 +3454,25 @@
   }
  },
  "fundamentals:BUD": {
-  "fetched_at": "2026-11-11T12:33:43.636463+00:00",
+  "fetched_at": "2026-12-08T12:35:38.601440+00:00",
   "value": {
    "description": "Anheuser-Busch InBev SA/NV produces and sells beer in North America, Middle Americas, South America, Europe, the Middle East, Africa, and the Asia Pacific.",
-   "gross_margin": 0.5633478682170543,
-   "gross_margin_change": -0.011622119778143758,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Beverages - Brewers",
    "last_earnings": {
     "eps_actual": 1.21,
     "eps_estimate": 1.16653,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
-   "operating_margin": 0.27483042635658916,
-   "operating_margin_change": -0.0015201138594972963,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 15133000000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 15555000000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 15267000000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 16660000000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 16512000000.0
-    }
-   ],
-   "revenue_qoq": -0.008883553421368595,
-   "revenue_yoy": 0.09112535518403497,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-18",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Consumer Defensive"
   }
  },
@@ -5344,46 +5281,25 @@
   }
  },
  "fundamentals:CRCL": {
-  "fetched_at": "2026-11-24T12:35:34.021187+00:00",
+  "fetched_at": "2026-12-08T12:35:38.601430+00:00",
   "value": {
    "description": "Circle Internet Group, Inc. operates as a platform, network, and market infrastructure for stablecoin and blockchain applications.",
-   "gross_margin": 0.380539445569831,
-   "gross_margin_change": 0.15974565105524055,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Capital Markets",
    "last_earnings": {
     "eps_actual": 0.84,
     "eps_estimate": 0.39063,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-04",
-   "operating_margin": 0.2383846232113291,
-   "operating_margin_change": 0.1903876461040378,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 739759000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 770232000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 694133000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 701315000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 864888000.0
-    }
-   ],
-   "revenue_qoq": 0.23323756086779834,
-   "revenue_yoy": 0.16914833074014646,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-24",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Financial Services"
   }
  },
@@ -5476,46 +5392,25 @@
   }
  },
  "fundamentals:CRM": {
-  "fetched_at": "2026-10-02T12:47:35.129946+00:00",
+  "fetched_at": "2026-12-08T12:35:38.679252+00:00",
   "value": {
    "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific.",
-   "gross_margin": 0.7665050683120317,
-   "gross_margin_change": -0.0026496968006962662,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Software - Application",
    "last_earnings": {
-    "eps_actual": 5.9,
-    "eps_estimate": 3.27116,
-    "quarter": "2026-07-31"
+    "eps_actual": 4.14,
+    "eps_estimate": 3.44661,
+    "quarter": "2026-10-31"
    },
-   "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-02",
-   "operating_margin": 0.21375055090348172,
-   "operating_margin_change": -0.0042499880348098595,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-07-31",
-     "revenue": 10236000000.0
-    },
-    {
-     "quarter": "2025-10-31",
-     "revenue": 10259000000.0
-    },
-    {
-     "quarter": "2026-01-31",
-     "revenue": 11201000000.0
-    },
-    {
-     "quarter": "2026-04-30",
-     "revenue": 11133000000.0
-    },
-    {
-     "quarter": "2026-07-31",
-     "revenue": 11345000000.0
-    }
-   ],
-   "revenue_qoq": 0.01904248630198513,
-   "revenue_yoy": 0.1083431027745212,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-24",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Technology"
   }
  },
@@ -7448,46 +7343,25 @@
   }
  },
  "fundamentals:ETSY": {
-  "fetched_at": "2026-11-24T12:35:34.052758+00:00",
+  "fetched_at": "2026-12-08T12:35:38.601407+00:00",
   "value": {
    "description": "Etsy, Inc., together with its subsidiaries, operates two-sided online marketplaces that connect buyers and sellers in the United States, the United Kingdom, and internationally.",
-   "gross_margin": 0.7265957032011542,
-   "gross_margin_change": 0.002316809928092023,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Internet Retail",
    "last_earnings": {
     "eps_actual": 7.31,
     "eps_estimate": 1.01946,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-28",
-   "operating_margin": 0.1609212831188111,
-   "operating_margin_change": -0.026517835976582832,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 624153000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 881636000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 631277000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 668313000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 692469000.0
-    }
-   ],
-   "revenue_qoq": 0.03614474056317918,
-   "revenue_yoy": 0.10945393196860387,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-25",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Consumer Cyclical"
   }
  },
@@ -9252,46 +9126,25 @@
   }
  },
  "fundamentals:HIMS": {
-  "fetched_at": "2026-11-23T12:35:47.473113+00:00",
+  "fetched_at": "2026-12-08T12:35:38.677993+00:00",
   "value": {
    "description": "Hims & Hers Health, Inc. operates as a consumer-first health and wellness platform that connects consumers to licensed healthcare professionals in the United States, the United Kingdom, Canada, Germany, the Republic of\u2026",
-   "gross_margin": 0.5718940264361116,
-   "gross_margin_change": -0.06644116117325305,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Drug Manufacturers - Specialty & Generic",
    "last_earnings": {
     "eps_actual": -0.14,
     "eps_estimate": 0.05632,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-09",
-   "operating_margin": -0.0742902132027813,
-   "operating_margin_change": 0.05474615627521566,
-   "profitable": false,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 598976000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 617818000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 608104000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 753214000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 890373000.0
-    }
-   ],
-   "revenue_qoq": 0.1820983146887869,
-   "revenue_yoy": 0.48649194625494174,
+   "latest_quarter": null,
+   "next_earnings": "2027-03-01",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Healthcare"
   }
  },
@@ -10748,46 +10601,25 @@
   }
  },
  "fundamentals:KHC": {
-  "fetched_at": "2026-11-02T12:32:58.994577+00:00",
+  "fetched_at": "2026-12-08T12:35:38.808592+00:00",
   "value": {
    "description": "The Kraft Heinz Company, together with its subsidiaries, manufactures and markets food and beverage products in North America and internationally.",
-   "gross_margin": 0.32385819227084,
-   "gross_margin_change": -0.043100630285799635,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Packaged Foods",
    "last_earnings": {
-    "eps_actual": 0.56,
-    "eps_estimate": 0.53031,
-    "quarter": "2026-06-30"
+    "eps_actual": 0.53,
+    "eps_estimate": 0.42353,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-11-04",
-   "operating_margin": 0.14707761098690514,
-   "operating_margin_change": -0.04442230632746563,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 6352000000.0
-    },
-    {
-     "quarter": "2025-09-30",
-     "revenue": 6237000000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 6354000000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 6047000000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 6262000000.0
-    }
-   ],
-   "revenue_qoq": 0.03555482057218451,
-   "revenue_yoy": -0.01416876574307302,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-10",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Consumer Defensive"
   }
  },
@@ -11012,46 +10844,25 @@
   }
  },
  "fundamentals:KO": {
-  "fetched_at": "2026-09-15T12:42:53.175594+00:00",
+  "fetched_at": "2026-12-08T12:35:38.735259+00:00",
   "value": {
    "description": "The Coca-Cola Company, a beverage company, manufactures and sells various nonalcoholic beverages in the United States and internationally.",
-   "gross_margin": 0.6289237668161435,
-   "gross_margin_change": -0.0006464705154793915,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Beverages - Non-Alcoholic",
    "last_earnings": {
-    "eps_actual": 0.97,
-    "eps_estimate": 0.93225,
-    "quarter": "2026-06-30"
+    "eps_actual": 0.91,
+    "eps_estimate": 0.88091,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-10-20",
-   "operating_margin": 0.3508968609865471,
-   "operating_margin_change": 0.00035163969084472946,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 12535000000.0
-    },
-    {
-     "quarter": "2025-09-30",
-     "revenue": 12455000000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 11822000000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 12472000000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 13380000000.0
-    }
-   ],
-   "revenue_qoq": 0.07280307889672866,
-   "revenue_yoy": 0.06741124850418823,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-09",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Consumer Defensive"
   }
  },
@@ -12024,46 +11835,25 @@
   }
  },
  "fundamentals:M": {
-  "fetched_at": "2026-09-11T20:21:45.765300+00:00",
+  "fetched_at": "2026-12-08T12:35:38.747738+00:00",
   "value": {
    "description": "Macy's, Inc., an omni-channel retail organization, operates stores, websites, and mobile applications in the United States.",
-   "gross_margin": 0.4153720359771055,
-   "gross_margin_change": 0.04030887276336115,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Department Stores",
    "last_earnings": {
-    "eps_actual": 0.4,
-    "eps_estimate": 0.36793,
-    "quarter": "2026-07-31"
+    "eps_actual": -0.06,
+    "eps_estimate": -0.1693,
+    "quarter": "2026-10-31"
    },
-   "latest_quarter": "2026-04-30",
-   "next_earnings": "2026-12-02",
-   "operating_margin": 0.016353229762878167,
-   "operating_margin_change": -0.06070589100518651,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-04-30",
-     "revenue": 4793000000.0
-    },
-    {
-     "quarter": "2025-07-31",
-     "revenue": 4999000000.0
-    },
-    {
-     "quarter": "2025-10-31",
-     "revenue": 4913000000.0
-    },
-    {
-     "quarter": "2026-01-31",
-     "revenue": 7916000000.0
-    },
-    {
-     "quarter": "2026-04-30",
-     "revenue": 4892000000.0
-    }
-   ],
-   "revenue_qoq": -0.38201111672561905,
-   "revenue_yoy": 0.020655122052994024,
+   "latest_quarter": null,
+   "next_earnings": "2027-03-17",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Consumer Cyclical"
   }
  },
@@ -14376,46 +14166,25 @@
   }
  },
  "fundamentals:OXY": {
-  "fetched_at": "2026-11-23T12:35:47.965076+00:00",
+  "fetched_at": "2026-12-08T12:35:38.783207+00:00",
   "value": {
    "description": "Occidental Petroleum Corporation, together with its subsidiaries, engages in the acquisition, exploration, and development of oil and gas properties in the United States and internationally.",
-   "gross_margin": 0.47921425308359983,
-   "gross_margin_change": -0.09586324226667914,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Oil & Gas E&P",
    "last_earnings": {
     "eps_actual": 1.91,
     "eps_estimate": 1.4806,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-09",
-   "operating_margin": 0.3293741434444952,
-   "operating_margin_change": -0.12505859059146263,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 5519000000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 1752000000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 5230000000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 8065000000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 6567000000.0
-    }
-   ],
-   "revenue_qoq": -0.18574085554866704,
-   "revenue_yoy": 0.1898894727305671,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-17",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Energy"
   }
  },
@@ -16657,6 +16426,29 @@
    "revenue_qoq": -0.05825066065935969,
    "revenue_yoy": -0.04145195001425728,
    "sector": "Technology"
+  }
+ },
+ "fundamentals:SG": {
+  "fetched_at": "2026-12-08T12:35:38.664069+00:00",
+  "value": {
+   "description": "Sweetgreen, Inc., together with its subsidiaries, operates fast food restaurants serving healthy food and beverages in the United States.",
+   "gross_margin": null,
+   "gross_margin_change": null,
+   "industry": "Restaurants",
+   "last_earnings": {
+    "eps_actual": -0.20328,
+    "eps_estimate": -0.25074,
+    "quarter": "2026-09-30"
+   },
+   "latest_quarter": null,
+   "next_earnings": "2027-02-25",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
+   "sector": "Consumer Cyclical"
   }
  },
  "fundamentals:SHAK": {
@@ -19267,7 +19059,7 @@
   }
  },
  "fundamentals:UPST": {
-  "fetched_at": "2026-11-20T12:34:39.132936+00:00",
+  "fetched_at": "2026-12-08T12:35:38.643101+00:00",
   "value": {
    "description": "Upstart Holdings, Inc., together with its subsidiaries, operates a cloud-based artificial intelligence (AI) lending platform in the United States.",
    "gross_margin": null,
@@ -19278,35 +19070,14 @@
     "eps_estimate": 0.64915,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-03",
+   "latest_quarter": null,
+   "next_earnings": "2027-02-09",
    "operating_margin": null,
    "operating_margin_change": null,
    "profitable": null,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 277105000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 276218000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 308214000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 364708000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 370522000.0
-    }
-   ],
-   "revenue_qoq": 0.015941520339559423,
-   "revenue_yoy": 0.3371176990671405,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Financial Services"
   }
  },
@@ -19795,7 +19566,7 @@
   }
  },
  "fundamentals:VOD": {
-  "fetched_at": "2026-11-25T12:35:57.019859+00:00",
+  "fetched_at": "2026-12-08T12:35:38.572274+00:00",
   "value": {
    "description": "Vodafone Group Public Limited Company provides telecommunication services in Germany, the United Kingdom, rest of Europe, Turkey, and South Africa.",
    "gross_margin": null,
@@ -19803,7 +19574,7 @@
    "industry": "Telecom Services",
    "last_earnings": null,
    "latest_quarter": null,
-   "next_earnings": "2026-11-10",
+   "next_earnings": "2027-05-18",
    "operating_margin": null,
    "operating_margin_change": null,
    "profitable": null,
@@ -20386,46 +20157,25 @@
   }
  },
  "fundamentals:WRBY": {
-  "fetched_at": "2026-11-19T12:34:43.456490+00:00",
+  "fetched_at": "2026-12-08T12:35:38.814967+00:00",
   "value": {
    "description": "Warby Parker Inc. sells eyewear products through its retail and e-commerce platform in the United States and Canada.",
-   "gross_margin": 0.544143665597483,
-   "gross_margin_change": -0.03526451491213234,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Medical Instruments & Supplies",
    "last_earnings": {
     "eps_actual": 0.1205,
     "eps_estimate": 0.09255,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
-   "operating_margin": 0.014534087890984126,
-   "operating_margin_change": 0.0010867329903637736,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 221680000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 211968000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 242447000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 235511000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 244735000.0
-    }
-   ],
-   "revenue_qoq": 0.03916589883275101,
-   "revenue_yoy": 0.10400126308191981,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-25",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Healthcare"
   }
  },
