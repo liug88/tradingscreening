@@ -836,46 +836,25 @@
   }
  },
  "fundamentals:AFL": {
-  "fetched_at": "2026-09-11T20:21:48.122060+00:00",
+  "fetched_at": "2026-12-09T12:40:24.378563+00:00",
   "value": {
    "description": "Aflac Incorporated, through its subsidiaries, provides supplemental health and life insurance products.",
    "gross_margin": null,
    "gross_margin_change": null,
    "industry": "Insurance - Life",
    "last_earnings": {
-    "eps_actual": 1.75,
-    "eps_estimate": 1.75787,
-    "quarter": "2026-06-30"
+    "eps_actual": 2.43,
+    "eps_estimate": 1.79681,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-11-04",
+   "latest_quarter": null,
+   "next_earnings": "2027-02-03",
    "operating_margin": null,
    "operating_margin_change": null,
    "profitable": null,
-   "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 4218000000.0
-    },
-    {
-     "quarter": "2025-09-30",
-     "revenue": 4793000000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 4891000000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 4408000000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 4194000000.0
-    }
-   ],
-   "revenue_qoq": -0.04854809437386565,
-   "revenue_yoy": -0.005689900426742556,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Financial Services"
   }
  },
@@ -1524,46 +1503,25 @@
   }
  },
  "fundamentals:AMZN": {
-  "fetched_at": "2026-11-19T12:34:44.043818+00:00",
+  "fetched_at": "2026-12-09T12:40:24.378120+00:00",
   "value": {
    "description": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally.",
-   "gross_margin": 0.5316870023372816,
-   "gross_margin_change": 0.01352636901515003,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Internet Retail",
    "last_earnings": {
     "eps_actual": 1.89,
     "eps_estimate": 1.95787,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
-   "operating_margin": 0.1390286416036129,
-   "operating_margin_change": 0.007626419246724636,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 167702000000.0
-    },
-    {
-     "quarter": "2025-09-30",
-     "revenue": 180169000000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 213386000000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 181519000000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 201944000000.0
-    }
-   ],
-   "revenue_qoq": 0.11252265603049816,
-   "revenue_yoy": 0.20418361140594632,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-04",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Consumer Cyclical"
   }
  },
@@ -2184,46 +2142,25 @@
   }
  },
  "fundamentals:AVAV": {
-  "fetched_at": "2026-12-03T12:44:49.479894+00:00",
+  "fetched_at": "2026-12-09T12:40:24.378092+00:00",
   "value": {
    "description": "AeroVironment, Inc., a defense technology provider, designs, develops, produces, delivers, and supports a portfolio of robotic systems and related services for government agencies and businesses in the United States and\u2026",
-   "gross_margin": 0.25931653104122876,
-   "gross_margin_change": -0.05648762596233725,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Aerospace & Defense",
    "last_earnings": {
-    "eps_actual": 0.59,
-    "eps_estimate": 0.24785,
-    "quarter": "2026-07-31"
+    "eps_actual": 0.89,
+    "eps_estimate": 0.42107,
+    "quarter": "2026-10-31"
    },
-   "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-08",
-   "operating_margin": -0.02262482049574393,
-   "operating_margin_change": -0.11137104876935305,
-   "profitable": false,
-   "revenue_history": [
-    {
-     "quarter": "2025-07-31",
-     "revenue": 454676000.0
-    },
-    {
-     "quarter": "2025-10-31",
-     "revenue": 472508000.0
-    },
-    {
-     "quarter": "2026-01-31",
-     "revenue": 408045000.0
-    },
-    {
-     "quarter": "2026-04-30",
-     "revenue": 641616000.0
-    },
-    {
-     "quarter": "2026-07-31",
-     "revenue": 480490000.0
-    }
-   ],
-   "revenue_qoq": -0.25112528365876163,
-   "revenue_yoy": 0.05677449436521842,
+   "latest_quarter": null,
+   "next_earnings": "2027-03-02",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Industrials"
   }
  },
@@ -6507,46 +6444,25 @@
   }
  },
  "fundamentals:DLR": {
-  "fetched_at": "2026-11-12T12:34:36.092584+00:00",
+  "fetched_at": "2026-12-09T12:40:24.528417+00:00",
   "value": {
    "description": "Digital Realty Trust, Inc. brings companies and data together by delivering the full spectrum of data center, colocation and interconnection solutions.",
-   "gross_margin": 0.5548864655401704,
-   "gross_margin_change": -0.018086547101305417,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "REIT - Specialty",
    "last_earnings": {
     "eps_actual": 0.6076,
     "eps_estimate": 0.575,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
-   "operating_margin": 0.18013338814077665,
-   "operating_margin_change": 0.0072966301952870904,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 1493150000.0
-    },
-    {
-     "quarter": "2025-09-30",
-     "revenue": 1577234000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 1634671000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 1635173000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 1902418000.0
-    }
-   ],
-   "revenue_qoq": 0.16343530623365243,
-   "revenue_yoy": 0.27409704316378125,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-11",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Real Estate"
   }
  },
@@ -7718,46 +7634,25 @@
   }
  },
  "fundamentals:FIGR": {
-  "fetched_at": "2026-11-20T12:34:38.058755+00:00",
+  "fetched_at": "2026-12-09T12:40:24.609141+00:00",
   "value": {
    "description": "Figure Technology Solutions, Inc., a financial technology company, provides blockchain-based products and solutions in the United States.",
-   "gross_margin": 0.9569261501966415,
-   "gross_margin_change": -0.003816748893199051,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Capital Markets",
    "last_earnings": {
     "eps_actual": 0.4912,
     "eps_estimate": 0.37,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-12",
-   "operating_margin": 0.4101934508326917,
-   "operating_margin_change": -0.025129383316527587,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 153733000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 167012000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 161093000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 222049000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 288342000.0
-    }
-   ],
-   "revenue_qoq": 0.2985512206765173,
-   "revenue_yoy": 0.8756025056429004,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-25",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Financial Services"
   }
  },
@@ -10029,46 +9924,25 @@
   }
  },
  "fundamentals:INTU": {
-  "fetched_at": "2026-11-25T12:35:56.869564+00:00",
+  "fetched_at": "2026-12-09T12:40:24.465547+00:00",
   "value": {
    "description": "Intuit Inc. provides financial management, payments and capital, compliance, and marketing products and services in the United States.",
-   "gross_margin": 0.7588424437299035,
-   "gross_margin_change": -0.022278364722094657,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Software - Application",
    "last_earnings": {
     "eps_actual": 2.91,
     "eps_estimate": 2.46247,
     "quarter": "2026-10-31"
    },
-   "latest_quarter": "2026-10-31",
-   "next_earnings": "2026-11-19",
-   "operating_margin": 0.2018833256775379,
-   "operating_margin_change": 0.02549379880569591,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-10-31",
-     "revenue": 3885000000.0
-    },
-    {
-     "quarter": "2026-01-31",
-     "revenue": 4651000000.0
-    },
-    {
-     "quarter": "2026-04-30",
-     "revenue": 8558000000.0
-    },
-    {
-     "quarter": "2026-07-31",
-     "revenue": 4354000000.0
-    },
-    {
-     "quarter": "2026-10-31",
-     "revenue": 4354000000.0
-    }
-   ],
-   "revenue_qoq": 0.0,
-   "revenue_yoy": 0.12072072072072082,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-25",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Technology"
   }
  },
@@ -10249,46 +10123,25 @@
   }
  },
  "fundamentals:IRM": {
-  "fetched_at": "2026-11-20T12:34:38.337367+00:00",
+  "fetched_at": "2026-12-09T12:40:24.538068+00:00",
   "value": {
    "description": "Iron Mountain Incorporated partners with more than 240,000 customers across 61 countries, including approximately 95% of the Fortune 1000.",
-   "gross_margin": 0.534492069544267,
-   "gross_margin_change": 0.006931551432942662,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "REIT - Specialty",
    "last_earnings": {
     "eps_actual": 0.64,
     "eps_estimate": 0.61162,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
-   "operating_margin": 0.21270189092125708,
-   "operating_margin_change": 0.022111854737049796,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 1754093000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 1843167000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 1936149000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 2029062000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 1990617000.0
-    }
-   ],
-   "revenue_qoq": -0.01894717854851158,
-   "revenue_yoy": 0.13484119713150888,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-11",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Real Estate"
   }
  },
@@ -10425,46 +10278,25 @@
   }
  },
  "fundamentals:JD": {
-  "fetched_at": "2026-11-30T12:36:09.162545+00:00",
+  "fetched_at": "2026-12-09T12:40:24.528439+00:00",
   "value": {
    "description": "JD.com, Inc. operates as a supply chain-based technology and service provider in the People's Republic of China and Europe.",
-   "gross_margin": 0.1807566708549612,
-   "gross_margin_change": 0.009547580811918588,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Internet Retail",
    "last_earnings": {
     "eps_actual": 5.88,
     "eps_estimate": 5.8799,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-17",
-   "operating_margin": 0.01844033941335883,
-   "operating_margin_change": 0.006480212277467191,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 299059000000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 352284000000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 315694000000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 346401000000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 309593000000.0
-    }
-   ],
-   "revenue_qoq": -0.10625835375763926,
-   "revenue_yoy": 0.035223818711358046,
+   "latest_quarter": null,
+   "next_earnings": "2027-03-04",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Consumer Cyclical"
   }
  },
@@ -13074,46 +12906,25 @@
   }
  },
  "fundamentals:NET": {
-  "fetched_at": "2026-11-20T12:34:37.909587+00:00",
+  "fetched_at": "2026-12-09T12:40:24.465569+00:00",
   "value": {
    "description": "Cloudflare, Inc. operates as a cloud services provider that delivers a range of services to businesses worldwide.",
-   "gross_margin": 0.7121082972423461,
-   "gross_margin_change": -0.005525645759775766,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Software - Infrastructure",
    "last_earnings": {
     "eps_actual": 0.38,
     "eps_estimate": 0.34225,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
-   "operating_margin": -0.07272467038886254,
-   "operating_margin_change": 0.006295702825554014,
-   "profitable": false,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 562027000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 614507000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 639755000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 696061000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 782513000.0
-    }
-   ],
-   "revenue_qoq": 0.12420175817924006,
-   "revenue_yoy": 0.3923049960233227,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-09",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Technology"
   }
  },
@@ -14321,46 +14132,25 @@
   }
  },
  "fundamentals:PATH": {
-  "fetched_at": "2026-10-02T12:47:35.174372+00:00",
+  "fetched_at": "2026-12-09T12:40:24.465578+00:00",
   "value": {
    "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and internationally.",
-   "gross_margin": 0.803568991068991,
-   "gross_margin_change": -0.012560765947324137,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Software - Infrastructure",
    "last_earnings": {
-    "eps_actual": 0.15,
-    "eps_estimate": 0.14766,
-    "quarter": "2026-07-31"
+    "eps_actual": 0.21,
+    "eps_estimate": 0.19161,
+    "quarter": "2026-10-31"
    },
-   "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-02",
-   "operating_margin": 0.07703482703482703,
-   "operating_margin_change": 0.01014141383827459,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-07-31",
-     "revenue": 361728000.0
-    },
-    {
-     "quarter": "2025-10-31",
-     "revenue": 411113000.0
-    },
-    {
-     "quarter": "2026-01-31",
-     "revenue": 481107000.0
-    },
-    {
-     "quarter": "2026-04-30",
-     "revenue": 418382000.0
-    },
-    {
-     "quarter": "2026-07-31",
-     "revenue": 410256000.0
-    }
-   ],
-   "revenue_qoq": -0.019422441692042214,
-   "revenue_yoy": 0.13415605095541405,
+   "latest_quarter": null,
+   "next_earnings": "2027-03-10",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Technology"
   }
  },
@@ -14629,7 +14419,7 @@
   }
  },
  "fundamentals:PGR": {
-  "fetched_at": "2026-10-26T14:15:03.584798+00:00",
+  "fetched_at": "2026-12-09T12:40:24.388733+00:00",
   "value": {
    "description": "The Progressive Corporation operates as an insurance company in the United States.",
    "gross_margin": null,
@@ -14637,38 +14427,17 @@
    "industry": "Insurance - Property & Casualty",
    "last_earnings": {
     "eps_actual": 4.5956,
-    "eps_estimate": 4.41103,
+    "eps_estimate": 4.40348,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-10-14",
+   "latest_quarter": null,
+   "next_earnings": "2027-01-27",
    "operating_margin": null,
    "operating_margin_change": null,
    "profitable": null,
-   "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 21995000000.0
-    },
-    {
-     "quarter": "2025-09-30",
-     "revenue": 22502000000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 22738000000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 22180000000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 23599000000.0
-    }
-   ],
-   "revenue_qoq": 0.06397655545536529,
-   "revenue_yoy": 0.07292566492384633,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Financial Services"
   }
  },
@@ -17500,46 +17269,25 @@
   }
  },
  "fundamentals:STZ": {
-  "fetched_at": "2026-10-15T12:46:29.053676+00:00",
+  "fetched_at": "2026-12-09T12:40:24.446329+00:00",
   "value": {
    "description": "Constellation Brands, Inc., together with its subsidiaries, produces, imports, markets, and sells beer, wine, and spirits in the United States, Canada, Mexico, New Zealand, and Italy.",
-   "gross_margin": 0.5428536194351955,
-   "gross_margin_change": 0.0472281637534957,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Beverages - Brewers",
    "last_earnings": {
     "eps_actual": 3.74,
     "eps_estimate": 3.54593,
     "quarter": "2026-08-31"
    },
-   "latest_quarter": "2026-05-31",
-   "next_earnings": "2026-10-06",
-   "operating_margin": 0.3549965059399022,
-   "operating_margin_change": 0.07835865571596717,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-05-31",
-     "revenue": 2515000000.0
-    },
-    {
-     "quarter": "2025-08-31",
-     "revenue": 2481000000.0
-    },
-    {
-     "quarter": "2025-11-30",
-     "revenue": 2222800000.0
-    },
-    {
-     "quarter": "2026-02-28",
-     "revenue": 1920200000.0
-    },
-    {
-     "quarter": "2026-05-31",
-     "revenue": 2432700000.0
-    }
-   ],
-   "revenue_qoq": 0.26689928132486207,
-   "revenue_yoy": -0.03272365805168986,
+   "latest_quarter": null,
+   "next_earnings": "2027-01-07",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Consumer Defensive"
   }
  },
@@ -18424,46 +18172,25 @@
   }
  },
  "fundamentals:TTD": {
-  "fetched_at": "2026-11-06T12:33:11.144243+00:00",
+  "fetched_at": "2026-12-09T12:40:24.592630+00:00",
   "value": {
    "description": "The Trade Desk, Inc. operates as a technology company in the United States and internationally.",
-   "gross_margin": 0.7422121593103767,
-   "gross_margin_change": 0.006374387465131526,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Advertising Agencies",
    "last_earnings": {
-    "eps_actual": 0.34,
-    "eps_estimate": 0.39823,
-    "quarter": "2026-06-30"
+    "eps_actual": 0.33,
+    "eps_estimate": 0.25385,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-11-09",
-   "operating_margin": 0.14205440964846158,
-   "operating_margin_change": 0.04530428589273289,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 694039000.0
-    },
-    {
-     "quarter": "2025-09-30",
-     "revenue": 739433000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 846791000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 688857000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 715057000.0
-    }
-   ],
-   "revenue_qoq": 0.03803401867150957,
-   "revenue_yoy": 0.030283600777477826,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-25",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Communication Services"
   }
  },
@@ -20224,46 +19951,25 @@
   }
  },
  "fundamentals:WYNN": {
-  "fetched_at": "2026-11-13T12:33:22.314676+00:00",
+  "fetched_at": "2026-12-09T12:40:24.538087+00:00",
   "value": {
    "description": "Wynn Resorts, Limited designs, develops, and operates integrated resorts.",
-   "gross_margin": 0.38785935077229666,
-   "gross_margin_change": -0.02085114120560455,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Resorts & Casinos",
    "last_earnings": {
     "eps_actual": 0.33,
     "eps_estimate": 0.59452,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
-   "operating_margin": 0.10708130532316038,
-   "operating_margin_change": -0.058148134834346665,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 1833747000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 1865983000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 1856762000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 1856933000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 1689053000.0
-    }
-   ],
-   "revenue_qoq": -0.09040713908363951,
-   "revenue_yoy": -0.07890619589289039,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-11",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Consumer Cyclical"
   }
  },
