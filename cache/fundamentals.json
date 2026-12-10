@@ -2010,90 +2010,48 @@
   }
  },
  "fundamentals:ASO": {
-  "fetched_at": "2026-09-16T12:43:49.761764+00:00",
+  "fetched_at": "2026-12-10T12:41:31.689825+00:00",
   "value": {
    "description": "Academy Sports and Outdoors, Inc., through its subsidiaries, operates as a sporting goods and outdoor recreational retailer in the United States.",
-   "gross_margin": 0.4042421317501222,
-   "gross_margin_change": 0.07182396063674723,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Specialty Retail",
    "last_earnings": {
-    "eps_actual": 2.31,
-    "eps_estimate": 2.08017,
-    "quarter": "2026-07-31"
+    "eps_actual": 1.29,
+    "eps_estimate": 1.31917,
+    "quarter": "2026-10-31"
    },
-   "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-08",
-   "operating_margin": 0.14955699833362168,
-   "operating_margin_change": 0.09778526138161811,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-07-31",
-     "revenue": 1599838000.0
-    },
-    {
-     "quarter": "2025-10-31",
-     "revenue": 1383696000.0
-    },
-    {
-     "quarter": "2026-01-31",
-     "revenue": 1718472000.0
-    },
-    {
-     "quarter": "2026-04-30",
-     "revenue": 1442003000.0
-    },
-    {
-     "quarter": "2026-07-31",
-     "revenue": 1647285000.0
-    }
-   ],
-   "revenue_qoq": 0.14235892713121956,
-   "revenue_yoy": 0.029657377809503283,
+   "latest_quarter": null,
+   "next_earnings": "2027-03-16",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Consumer Cyclical"
   }
  },
  "fundamentals:ASST": {
-  "fetched_at": "2026-11-27T12:35:18.991903+00:00",
+  "fetched_at": "2026-12-10T12:41:31.709005+00:00",
   "value": {
    "description": "Strive, Inc. provides investment advisory and structured finance services.",
-   "gross_margin": -5.385756676557864,
-   "gross_margin_change": -0.33237347356568403,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Asset Management",
    "last_earnings": {
     "eps_actual": 5.46,
     "eps_estimate": 5.57,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-06",
-   "operating_margin": -7.920252225519288,
-   "operating_margin_change": -0.625114517256792,
-   "profitable": false,
-   "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 1511000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 1512000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 2760000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 2941000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 2696000.0
-    }
-   ],
-   "revenue_qoq": -0.08330499829989801,
-   "revenue_yoy": 0.7842488418266049,
+   "latest_quarter": null,
+   "next_earnings": "2027-03-18",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Financial Services"
   }
  },
@@ -8229,46 +8187,25 @@
   }
  },
  "fundamentals:GDDY": {
-  "fetched_at": "2026-11-27T12:35:18.861971+00:00",
+  "fetched_at": "2026-12-10T12:41:31.621566+00:00",
   "value": {
    "description": "GoDaddy Inc. engages in the design and development of cloud-based products in the United States and internationally.",
-   "gross_margin": 0.6282605455358473,
-   "gross_margin_change": -0.0097980060820263,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Software - Infrastructure",
    "last_earnings": {
     "eps_actual": 2.08,
     "eps_estimate": 1.89736,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-10-29",
-   "operating_margin": 0.27239528990907735,
-   "operating_margin_change": 0.001825182050833929,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 1265300000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 1273900000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 1266900000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 1298000000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 1341800000.0
-    }
-   ],
-   "revenue_qoq": 0.033744221879815184,
-   "revenue_yoy": 0.06045996996759673,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-25",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Technology"
   }
  },
@@ -9836,46 +9773,25 @@
   }
  },
  "fundamentals:INOD": {
-  "fetched_at": "2026-11-30T12:36:08.837394+00:00",
+  "fetched_at": "2026-12-10T12:41:31.644403+00:00",
   "value": {
    "description": "Innodata Inc. operates as a data engineering company in the United States, the United Kingdom, the Netherlands, Canada, Germany, Belgium, and internationally.",
-   "gross_margin": 0.3716559643581752,
-   "gross_margin_change": -0.08915452380140454,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Information Technology Services",
    "last_earnings": {
     "eps_actual": 0.29,
     "eps_estimate": 0.27233,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-05",
-   "operating_margin": 0.09051642996088602,
-   "operating_margin_change": -0.08160920221553733,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 62550000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 72376000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 90096000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 92142000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 95618000.0
-    }
-   ],
-   "revenue_qoq": 0.03772438193223504,
-   "revenue_yoy": 0.5286650679456435,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-25",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Technology"
   }
  },
@@ -12333,6 +12249,29 @@
    "sector": "Basic Materials"
   }
  },
+ "fundamentals:MPWR": {
+  "fetched_at": "2026-12-10T12:41:31.749270+00:00",
+  "value": {
+   "description": "Monolithic Power Systems, Inc. provides semiconductor-based power electronics solutions in China, Taiwan, South Korea, Southeast Asia, Europe, the United States, Japan, and internationally.",
+   "gross_margin": null,
+   "gross_margin_change": null,
+   "industry": "Semiconductors",
+   "last_earnings": {
+    "eps_actual": 8.19,
+    "eps_estimate": 7.74983,
+    "quarter": "2026-09-30"
+   },
+   "latest_quarter": null,
+   "next_earnings": "2027-02-04",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
+   "sector": "Technology"
+  }
+ },
  "fundamentals:MRK": {
   "fetched_at": "2026-11-24T12:35:33.616942+00:00",
   "value": {
@@ -13361,7 +13300,7 @@
   }
  },
  "fundamentals:NU": {
-  "fetched_at": "2026-11-30T12:36:09.145246+00:00",
+  "fetched_at": "2026-12-10T12:41:31.681905+00:00",
   "value": {
    "description": "Nu Holdings Ltd. provides digital banking platform in Brazil, Mexico, Colombia, the Cayman Islands, and the United States.",
    "gross_margin": null,
@@ -13372,35 +13311,14 @@
     "eps_estimate": 0.22278,
     "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-09-30",
-   "next_earnings": "2026-11-12",
+   "latest_quarter": null,
+   "next_earnings": "2027-02-24",
    "operating_margin": null,
    "operating_margin_change": null,
    "profitable": null,
-   "revenue_history": [
-    {
-     "quarter": "2025-09-30",
-     "revenue": 2729192000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 3137420000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 3538310000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 3769281000.0
-    },
-    {
-     "quarter": "2026-09-30",
-     "revenue": 4030414000.0
-    }
-   ],
-   "revenue_qoq": 0.06927926042128463,
-   "revenue_yoy": 0.4767792079120854,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Financial Services"
   }
  },
@@ -14530,46 +14448,25 @@
   }
  },
  "fundamentals:PL": {
-  "fetched_at": "2026-11-02T12:32:58.196296+00:00",
+  "fetched_at": "2026-12-10T12:41:31.644383+00:00",
   "value": {
    "description": "Planet Labs PBC engages in the design, construction, and launch of constellations of satellites with the intent of providing high-cadence geospatial data delivered to customers through an online platform in the United\u2026",
-   "gross_margin": 0.5655395857029607,
-   "gross_margin_change": 0.03021297922393784,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Aerospace & Defense",
    "last_earnings": {
     "eps_actual": 0.02,
     "eps_estimate": -0.02133,
     "quarter": "2026-07-31"
    },
-   "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-09",
-   "operating_margin": -0.11640471512770137,
-   "operating_margin_change": 0.2541529056901425,
-   "profitable": false,
-   "revenue_history": [
-    {
-     "quarter": "2025-07-31",
-     "revenue": 73386000.0
-    },
-    {
-     "quarter": "2025-10-31",
-     "revenue": 81254000.0
-    },
-    {
-     "quarter": "2026-01-31",
-     "revenue": 86822000.0
-    },
-    {
-     "quarter": "2026-04-30",
-     "revenue": 94150000.0
-    },
-    {
-     "quarter": "2026-07-31",
-     "revenue": 116052000.0
-    }
-   ],
-   "revenue_qoq": 0.23262878385554964,
-   "revenue_yoy": 0.5813915460714578,
+   "latest_quarter": null,
+   "next_earnings": "2026-12-10",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Industrials"
   }
  },
@@ -16829,46 +16726,25 @@
   }
  },
  "fundamentals:SNPS": {
-  "fetched_at": "2026-11-02T12:32:57.489870+00:00",
+  "fetched_at": "2026-12-10T12:41:31.611744+00:00",
   "value": {
    "description": "Synopsys, Inc. provides design IP solutions in the semiconductor and electronics industries.",
-   "gross_margin": 0.7257017258406135,
-   "gross_margin_change": 0.0024390505593616663,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Software - Infrastructure",
    "last_earnings": {
-    "eps_actual": 3.91,
-    "eps_estimate": 3.67334,
-    "quarter": "2026-07-31"
+    "eps_actual": 4.42,
+    "eps_estimate": 4.13227,
+    "quarter": "2026-10-31"
    },
-   "latest_quarter": "2026-07-31",
-   "next_earnings": "2026-12-09",
-   "operating_margin": 0.14520825477163882,
-   "operating_margin_change": 0.041376287513506624,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-07-31",
-     "revenue": 1739737000.0
-    },
-    {
-     "quarter": "2025-10-31",
-     "revenue": 2254860000.0
-    },
-    {
-     "quarter": "2026-01-31",
-     "revenue": 2408798000.0
-    },
-    {
-     "quarter": "2026-04-30",
-     "revenue": 2275985000.0
-    },
-    {
-     "quarter": "2026-07-31",
-     "revenue": 2476822000.0
-    }
-   ],
-   "revenue_qoq": 0.08824179421217626,
-   "revenue_yoy": 0.42367610736565364,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-24",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Technology"
   }
  },
@@ -19488,46 +19364,25 @@
   }
  },
  "fundamentals:W": {
-  "fetched_at": "2026-09-15T12:42:51.998883+00:00",
+  "fetched_at": "2026-12-10T12:41:31.711663+00:00",
   "value": {
    "description": "Wayfair Inc. engages in the e-commerce business in the United States and internationally.",
-   "gross_margin": 0.2995169082125604,
-   "gross_margin_change": -0.0007219181265730179,
+   "gross_margin": null,
+   "gross_margin_change": null,
    "industry": "Internet Retail",
    "last_earnings": {
-    "eps_actual": 0.95,
-    "eps_estimate": 0.92125,
-    "quarter": "2026-06-30"
+    "eps_actual": 0.93,
+    "eps_estimate": 0.81334,
+    "quarter": "2026-09-30"
    },
-   "latest_quarter": "2026-06-30",
-   "next_earnings": "2026-10-27",
-   "operating_margin": 0.030122193805058255,
-   "operating_margin_change": 0.025686847506866513,
-   "profitable": true,
-   "revenue_history": [
-    {
-     "quarter": "2025-06-30",
-     "revenue": 3273000000.0
-    },
-    {
-     "quarter": "2025-09-30",
-     "revenue": 3117000000.0
-    },
-    {
-     "quarter": "2025-12-31",
-     "revenue": 3337000000.0
-    },
-    {
-     "quarter": "2026-03-31",
-     "revenue": 2931000000.0
-    },
-    {
-     "quarter": "2026-06-30",
-     "revenue": 3519000000.0
-    }
-   ],
-   "revenue_qoq": 0.2006141248720572,
-   "revenue_yoy": 0.07516040329972506,
+   "latest_quarter": null,
+   "next_earnings": "2027-02-18",
+   "operating_margin": null,
+   "operating_margin_change": null,
+   "profitable": null,
+   "revenue_history": [],
+   "revenue_qoq": null,
+   "revenue_yoy": null,
    "sector": "Consumer Cyclical"
   }
  },
